@@ -1,0 +1,926 @@
+id,age,sex,dataset,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,ca,thal,num
+47,51.0,Male,Cleveland,non-anginal,110.0,175.0,FALSE,Normal,123.0,False,0.6,UPSLOPING,0.0,Normal,0
+583,41.0,Male,Hungary,asymptomatic,120.0,336.0,No,normal,118.0,Yes,3.0,flat,1.0,reversable defect,1
+609,41.0,1,Switzerland,ASYMPTOMATIC,125.0,0.0,,normal,176.0,No,1.6,upsloping,0.0,normal,2
+606,38.0,Male,Switzerland,asymptomatic,135.0,0.0,no,normal,150.0,0,0.0,Upsloping,3.0,NORMAL,2
+125,65.0,1,Cleveland,,138.0,282.0,TRUE,lv hypertrophy,174.0,0,1.4,flat,1.0,normal,1
+260,57.0,M,Cleveland,atypical angina,124.0,261.0,No,normal,141.0,No,0.3,Upsloping,0.0,reversable defect,1
+509,47.0,1,Hungary,Asymptomatic,150.0,226.0,No,normal,98.0,1,1.5,FLAT,0.0,reversable defect,1
+835,50.0,Male,Va Long Beach,asymptomatic,135.0,218.0,FALSE,normal,,,,flat,1.0,,1
+23,58.0,male,Cleveland,atypical angina,120.0,284.0,no,lv hypertrophy,160.0,No,1.8,flat,0.0,normal,1
+597,65.0,Male,Hungary,ASYMPTOMATIC,130.0,275.0,FALSE,st-t abnormality,115.0,True,1.0,FLAT,0.0,Normal,1
+301,57.0,M,Cleveland,asymptomatic,130.0,131.0,False,normal,115.0,TRUE,1.2,flat,1.0,Reversable Defect,3
+814,58.0,1,Va Long Beach,asymptomatic,110.0,198.0,FALSE,NORMAL,110.0,N,0.0,UPSLOPING,0.0,normal,1
+132,51.0,M,Cleveland,non-anginal,94.0,227.0,False,normal,154.0,Yes,0.0,Upsloping,1.0,reversable defect,0
+246,67.0,M,Cleveland,ASYMPTOMATIC,120.0,237.0,0,normal,71.0,N,1.0,flat,0.0,Normal,2
+901,57.0,Male,VA LONG BEACH,asymptomatic,122.0,264.0,no,lv hypertrophy,100.0,N,0.0, upsloping ,0.0,reversable defect,1
+661,57.0,M,Switzerland,non-anginal,105.0,0.0,FALSE,normal,148.0,No,0.3,flat,0.0,normal,1
+408,49.0,,Hungary,non-anginal,130.0,207.0,no,st-t abnormality,135.0,0,0.0,downsloping,0.0,reversable defect,0
+434,52.0,Male,Hungary,Non-Anginal,140.0,259.0,no,st-t abnormality,170.0,False,0.0,,1.0, normal ,0
+383,46.0,Male,Hungary, atypical angina ,140.0,275.0,No,normal,165.0,TRUE,0.0,Flat,0.0,normal,0
+703,64.0,Female,Switzerland,asymptomatic,95.0,0.0,,normal,145.0,0,1.1,downsloping,0.0,reversable defect,1
+428,52.0,Female,HUNGARY,atypical angina,140.0,,No,normal,140.0,No,0.0,upsloping,1.0,reversable defect,0
+467,55.0,M,Hungary,non-anginal,120.0,220.0,no,lv hypertrophy,134.0,FALSE,0.0,,2.0,,0
+626,50.0,Male,Switzerland,asymptomatic,145.0,0.0,,normal,139.0,Y,0.7, flat ,1.0,,1
+850,48.0,M,VA Long Beach,ASYMPTOMATIC,,272.0,no,st-t abnormality,,,,,0.0,normal,0
+462,55.0,0,HUNGARY,atypical angina,130.0,394.0,No,lv hypertrophy,150.0,FALSE,0.0,FLAT,1.0,reversable defect,0
+127,56.0,Female,CLEVELAND,asymptomatic,200.0,288.0,True, lv hypertrophy ,133.0,Y,4.0,DOWNSLOPING,2.0, reversable defect ,3
+628,51.0,M,Switzerland,asymptomatic,110.0,0.0,,Normal,92.0,FALSE,0.0,flat,1.0,normal,4
+861,75.0,Male,VA Long Beach,,160.0,310.0,Yes,normal,112.0,Yes,2.0,Downsloping,0.0,REVERSABLE DEFECT,0
+722,44.0,1,VA Long Beach,asymptomatic,130.0,209.0,False,st-t abnormality,127.0,FALSE,0.0,upsloping,0.0,,0
+574,55.0,M,Hungary,asymptomatic,145.0,248.0,False,normal,96.0,Yes,2.0,Flat,0.0,,1
+352,41.0,M,Hungary,atypical angina,120.0,291.0,FALSE,st-t abnormality,160.0,False,0.0,,1.0,normal,0
+334,39.0,0,Hungary,NON-ANGINAL,110.0,182.0,No,st-t abnormality,180.0,False,0.0,upsloping,2.0,reversable defect,0
+270,42.0,Male,Cleveland,non-anginal,130.0,180.0,False, normal ,150.0,0,0.0,upsloping,0.0,normal,0
+830,45.0,1,VA Long Beach,non-anginal,,236.0,no,normal,,,0.0,flat,0.0,normal,0
+549,54.0,M,Hungary,asymptomatic,200.0,198.0,no,normal,142.0,Yes,2.0,flat,0.0,Reversable Defect,1
+130,62.0,Female,Cleveland,asymptomatic,124.0,209.0,no,normal,163.0,No,0.0,Upsloping,0.0,normal,0
+769,59.0,M,VA Long Beach,,,0.0,No, normal ,128.0,TRUE,2.0,downsloping,0.0,reversable defect,2
+856,62.0,M,VA Long Beach,NON-ANGINAL,120.0,220.0,No,lv hypertrophy,86.0,FALSE,0.0,,0.0,reversable defect,0
+237,56.0,Male,Cleveland,asymptomatic,130.0,283.0,yes,lv hypertrophy,103.0,True,1.6,DOWNSLOPING,0.0,REVERSABLE DEFECT,2
+4,37.0,1,CLEVELAND,NON-ANGINAL,130.0,250.0,No,normal,187.0,N,3.5,downsloping,0.0,normal,0
+82,53.0,0,CLEVELAND,asymptomatic,130.0,264.0,False,Lv Hypertrophy,143.0,No,0.4,flat,0.0,normal,0
+776,68.0,Male,VA LONG BEACH, asymptomatic ,138.0,0.0,FALSE,Normal,130.0,True,3.0,flat,0.0,reversable defect,2
+51,41.0,0,Cleveland,atypical angina,105.0,198.0,0,normal,168.0,N,0.0,upsloping,1.0,normal,0
+537,48.0,1,Hungary,asymptomatic,122.0,275.0,Yes,st-t abnormality,150.0,TRUE,2.0,downsloping,0.0,,1
+510,48.0,1,Hungary,asymptomatic,106.0,263.0,yes,normal,110.0,No,0.0,flat,0.0,normal,1
+192,51.0,1,Cleveland, asymptomatic ,140.0,298.0,No,NORMAL,122.0,TRUE,4.2,flat,3.0,reversable defect,3
+523,57.0,M,Hungary,atypical angina,140.0,265.0,FALSE,st-t abnormality,145.0,Yes,1.0,flat,,normal,1
+64,54.0,Female,Cleveland,non-anginal,135.0,304.0,True,normal,170.0,0,0.0,upsloping,0.0,Normal,0
+654,,Male,SWITZERLAND,NON-ANGINAL,125.0,0.0,,normal,98.0,False,-2.0,flat,1.0,reversable defect,2
+178,56.0,Male,CLEVELAND,asymptomatic,132.0,184.0,no,lv hypertrophy,105.0,Yes,2.1,flat,1.0,fixed defect,1
+155,64.0,M,Cleveland,asymptomatic,120.0,246.0,0, lv hypertrophy ,96.0,TRUE,2.2,Downsloping,1.0,Normal,3
+877,64.0,M,VA LONG BEACH,ASYMPTOMATIC,150.0,193.0,FALSE,St-T Abnormality,135.0,Yes,0.5,Flat,3.0,normal,2
+543,52.0,Male,HUNGARY,ASYMPTOMATIC,170.0,,no,normal,126.0,True,1.5,flat,1.0, reversable defect ,1
+668,58.0,1,SWITZERLAND,asymptomatic,130.0,0.0,False,ST-T ABNORMALITY,100.0,Yes,1.0,Flat,0.0,FIXED DEFECT,4
+816,63.0,M,VA Long Beach,Asymptomatic,160.0,267.0,Yes,St-T Abnormality,88.0,TRUE,2.0,,1.0,reversable defect,3
+375,45.0,Female, Hungary ,atypical angina,130.0,237.0,FALSE,normal,170.0,No,0.0,DOWNSLOPING,0.0,reversable defect,0
+300,68.0,M,Cleveland, asymptomatic ,144.0,193.0,TRUE,normal,141.0,False,3.4,flat,2.0,reversable defect,2
+770,42.0,M, VA Long Beach ,NON-ANGINAL,134.0,240.0,,normal,160.0,N,0.0,flat,,normal,0
+370,43.0,M,Hungary,atypical angina,142.0,207.0,no,normal,138.0,N,0.0, flat ,,,0
+248,47.0,M,CLEVELAND,asymptomatic,110.0,275.0,No,LV HYPERTROPHY,118.0,Yes,1.0,Flat,1.0,normal,1
+87,47.0,M,Cleveland,Non-Anginal,138.0,257.0,0,lv hypertrophy,156.0,FALSE,0.0,upsloping,0.0,normal,0
+858,74.0,M,VA Long Beach,typical angina,,216.0,TRUE,normal,98.0,,,downsloping,,reversable defect,3
+545,54.0,Male,Hungary,non-anginal,120.0,237.0,No, normal ,150.0,Yes,1.5,upsloping,0.0,reversable defect,1
+610,42.0,,Switzerland,asymptomatic,105.0,0.0,,normal,128.0,Yes,-1.5,downsloping,1.0,reversable defect,1
+85,52.0,Male, Cleveland ,atypical angina,120.0,325.0,False,Normal,172.0,N,0.2,upsloping,0.0,normal,0
+41,65.0,0,CLEVELAND,asymptomatic,150.0,225.0,No,lv hypertrophy,114.0,N,1.0,flat,3.0,Reversable Defect,4
+640,53.0,M,Switzerland,non-anginal,105.0,0.0,0,normal,115.0,No,0.0,flat,1.0,reversable defect,1
+482,59.0,0,Hungary,atypical angina,130.0,188.0,No, normal ,124.0,FALSE,1.0,flat,1.0,normal,0
+479,58.0,Male, Hungary ,ATYPICAL ANGINA,130.0,251.0,0,normal,110.0,No,0.0,Downsloping,0.0,normal,0
+18,54.0,M,Cleveland,asymptomatic,140.0,239.0,No,normal,160.0,No,1.2,UPSLOPING,0.0,normal,0
+502,41.0,Male,Hungary,Asymptomatic,110.0,289.0,FALSE,normal,170.0,FALSE,0.0,upsloping,1.0,fixed defect,1
+101,45.0,male,Cleveland,asymptomatic,115.0,260.0,FALSE,lv hypertrophy,185.0,No,0.0,upsloping,0.0,normal,0
+114,43.0,female,Cleveland, asymptomatic ,132.0,341.0,yes, lv hypertrophy ,136.0,TRUE,3.0,FLAT,0.0,reversable defect,2
+650,55.0,Male,SWITZERLAND,asymptomatic,115.0,0.0,, normal ,155.0,0,0.1,FLAT,0.0,Normal,1
+289,56.0,1,Cleveland,ATYPICAL ANGINA,130.0,221.0,FALSE,lv hypertrophy,163.0,N,0.0,upsloping,0.0, reversable defect ,0
+49,65.0,Female,Cleveland,NON-ANGINAL,140.0,417.0,1,lv hypertrophy,157.0,No,0.8,upsloping,1.0,normal,0
+604,38.0,M,Switzerland,non-anginal,100.0,0.0,,normal,179.0,No,-1.1,upsloping,0.0,Reversable Defect,0
+595,56.0,Male,Hungary,asymptomatic,155.0,342.0,Yes,normal,150.0,1,3.0,flat,1.0,Reversable Defect,1
+744,74.0,M,VA Long Beach,non-anginal,,0.0,No,NORMAL,131.0,,,flat,0.0,normal,0
+307,30.0,Female,HUNGARY,typical angina,170.0,237.0,0,st-t abnormality,170.0,FALSE,0.0,flat,0.0,fixed defect,0
+737,63.0,1,VA Long Beach,asymptomatic,170.0,177.0,no,normal,84.0,1,2.5,downsloping,0.0,normal,4
+729,,Male,VA Long Beach,non-anginal,120.0,0.0,,NORMAL,141.0,Yes,2.0,upsloping,,reversable defect,3
+75,44.0,Male,Cleveland,asymptomatic,110.0,197.0,FALSE,lv hypertrophy,177.0,N,0.0,upsloping,1.0,Normal,1
+33,64.0,M,Cleveland,non-anginal,140.0,335.0,False,NORMAL,158.0,No,0.0,upsloping,0.0,NORMAL,1
+54,44.0,M,Cleveland,atypical angina,130.0,219.0,No,lv hypertrophy,188.0,0,0.0,upsloping,0.0,normal,0
+688,61.0,Male,Switzerland,asymptomatic,150.0,0.0,0,normal,117.0,True,2.0,FLAT,1.0,Reversable Defect,2
+79,48.0,Male,Cleveland, atypical angina ,130.0,245.0,FALSE, lv hypertrophy ,180.0,0,0.2, flat ,0.0, normal ,0
+892,37.0,M,VA Long Beach,non-anginal,118.0,240.0,FALSE,lv hypertrophy,165.0,False,1.0,flat,3.0,normal,0
+43,71.0,Female,Cleveland,atypical angina,160.0,302.0,FALSE,normal,162.0,FALSE,0.4,upsloping,2.0,normal,0
+694,62.0,M,Switzerland,asymptomatic,115.0,0.0,,normal,128.0,1,2.5,downsloping,2.0,reversable defect,2
+452,54.0,1,HUNGARY,Atypical Angina,110.0,208.0,FALSE,normal,142.0,N,0.0,DOWNSLOPING,,normal,0
+28,66.0,F,Cleveland, typical angina ,150.0,226.0,0,normal,114.0,False,2.6,downsloping,0.0,normal,0
+683,61.0,Male,Switzerland, asymptomatic ,110.0,0.0,,normal,113.0,FALSE,1.4,flat,0.0,,1
+371,44.0,0,HUNGARY,asymptomatic,120.0,218.0,0,st-t abnormality,115.0,N,0.0,upsloping,0.0,reversable defect,0
+690,62.0,Female,SWITZERLAND, typical angina ,140.0,0.0,,normal,143.0,No,0.0,,0.0,normal,2
+639,53.0,M,Switzerland,atypical angina,130.0,0.0,No,St-T Abnormality,120.0,No,0.7, downsloping ,0.0,NORMAL,0
+26,50.0,female,Cleveland,NON-ANGINAL,120.0,219.0,no,normal,158.0,0,1.6,flat,0.0,Normal,0
+575,56.0,Female,Hungary,atypical angina,120.0,279.0,No, normal ,150.0,False,1.0,flat,0.0,reversable defect,1
+754,55.0,1,VA LONG BEACH,Non-Anginal,0.0,0.0,no,normal,155.0,0,1.5,flat,0.0,REVERSABLE DEFECT,3
+697,63.0,Male,Switzerland,asymptomatic,100.0,0.0,FALSE,NORMAL,109.0,0,-0.9,flat,0.0,,1
+139,35.0,M,Cleveland,asymptomatic,120.0,198.0,0,Normal,130.0,Y,1.6,flat,0.0, reversable defect ,1
+357,42.0,1,Hungary,ATYPICAL ANGINA,120.0,196.0,No,Normal,150.0,No,0.0,upsloping,1.0,Normal,0
+891,53.0,M,VA Long Beach,asymptomatic,124.0,243.0,False,Normal,122.0,Y,2.0,flat,3.0,reversable defect,1
+596,58.0,F,Hungary,atypical angina,180.0,393.0,No,NORMAL,110.0,Y,1.0,Flat,0.0,reversable defect,1
+351,41.0,F,Hungary, atypical angina ,130.0,245.0,no,normal,150.0,0,0.0,,1.0,Reversable Defect,0
+7,62.0,F,Cleveland,Asymptomatic,140.0,268.0,no,lv hypertrophy,160.0,FALSE,3.6,downsloping,2.0,normal,3
+416,50.0,Male,Hungary,ATYPICAL ANGINA,140.0,216.0,No,Normal,170.0,No,0.0,Flat,0.0,NORMAL,0
+8,57.0,Female,Cleveland,Asymptomatic,120.0,354.0,No,Normal,163.0,TRUE,0.6,upsloping,0.0,normal,0
+806,63.0,M,VA Long Beach,asymptomatic,130.0,308.0,FALSE,Normal,138.0,Yes,2.0,flat,0.0,normal,2
+490,62.0,Female,Hungary,typical angina,160.0,193.0,FALSE,normal,116.0,0,0.0,flat,0.0,,0
+870,61.0,Male,VA Long Beach,Asymptomatic,125.0,292.0,0,st-t abnormality,120.0,,,flat,1.0,reversable defect,3
+720,74.0,Male,Switzerland,atypical angina,145.0,0.0,,St-T Abnormality,123.0,False,1.3,upsloping,2.0,,1
+855,55.0,Male,Va Long Beach,asymptomatic,172.0,260.0,No,normal,73.0,N,2.0,DOWNSLOPING,0.0,,3
+581,65.0,M,Hungary,ASYMPTOMATIC,170.0,263.0,1,normal,112.0,TRUE,2.0,flat,3.0,reversable defect,1
+214,66.0,Female, Cleveland ,asymptomatic,178.0,228.0,1,normal,165.0,True,1.0,flat,2.0,reversable defect,3
+911,51.0,Female,VA Long Beach,asymptomatic,114.0,258.0,True,lv hypertrophy,96.0,No,1.0,Upsloping,2.0,reversable defect,0
+268,59.0,1,Cleveland,non-anginal,126.0,218.0,Yes,normal,134.0,FALSE,2.2,flat,1.0,Fixed Defect,2
+752,77.0,1,VA Long Beach,asymptomatic,124.0,171.0,No,st-t abnormality,110.0,Yes,2.0,upsloping,3.0,Fixed Defect,3
+200,59.0,Male,Cleveland,typical angina,160.0,273.0,FALSE,lv hypertrophy,125.0,FALSE,0.0, upsloping ,0.0, normal ,1
+220,59.0,Male,CLEVELAND,Asymptomatic,138.0,271.0,False,lv hypertrophy,182.0,0,0.0,upsloping,0.0,normal,0
+106,54.0,M,Cleveland,atypical angina,108.0,309.0,no,normal,156.0,FALSE,0.0,Upsloping,0.0,reversable defect,0
+137,70.0,Male,Cleveland,Asymptomatic,145.0,174.0,no,NORMAL,125.0,1,2.6,DOWNSLOPING,0.0,reversable defect,4
+611,42.0,M,SWITZERLAND,asymptomatic,145.0,0.0,FALSE,Normal,99.0,True,0.0,FLAT,0.0,reversable defect,2
+603,38.0,Female,SWITZERLAND,asymptomatic,110.0,0.0,0,normal,156.0,No,0.0,FLAT,0.0,NORMAL,1
+465,55.0,M,Hungary, atypical angina ,145.0,326.0,FALSE,normal,155.0,No,0.0,Flat,,normal,0
+832,61.0,1, VA Long Beach ,atypical angina,140.0,283.0,FALSE,Normal,,,,upsloping,2.0,,0
+175,64.0,Male,Cleveland,Asymptomatic,145.0,212.0,0,lv hypertrophy,132.0,No,2.0,Flat,2.0,fixed defect,4
+58,41.0,Male,Cleveland,asymptomatic,110.0,172.0,No,lv hypertrophy,158.0,False,0.0,upsloping,0.0,reversable defect,1
+120,65.0,Male,Cleveland,asymptomatic,135.0,254.0,FALSE,LV HYPERTROPHY,127.0,N,2.8,flat,1.0, reversable defect ,2
+333,38.0,M,Hungary,non-anginal,145.0,292.0,False,normal,130.0,No,0.0,,3.0,normal,0
+81,45.0,M,Cleveland,asymptomatic,104.0,208.0,No,lv hypertrophy,148.0,1,3.0,flat,0.0,NORMAL,0
+391,47.0,Male,Hungary,typical angina,110.0,249.0,0,NORMAL,150.0,No,0.0,,3.0,,0
+343,39.0,M,Hungary,asymptomatic,130.0,307.0,No,normal,140.0,No,0.0,downsloping,0.0,reversable defect,0
+135,43.0,0,CLEVELAND,Non-Anginal,122.0,213.0,False, normal ,165.0,No,0.2,flat,0.0,normal,0
+273,46.0,Male,Cleveland,Asymptomatic,140.0,311.0,0,normal,120.0,True,1.8,Flat,2.0,reversable defect,2
+548,54.0,M,Hungary,ASYMPTOMATIC,140.0,,FALSE, normal ,118.0,Y,0.0,FLAT,0.0,fixed defect,1
+871,41.0,Male,Va Long Beach,asymptomatic,150.0,171.0,no,normal,128.0,True,1.5,flat,0.0,normal,0
+573,55.0,M,Hungary,atypical angina,160.0,292.0,1,NORMAL,143.0,True,2.0,flat,0.0,reversable defect,1
+397,48.0,F, Hungary ,non-anginal,120.0,195.0,no,NORMAL,125.0,0,0.0,upsloping,0.0,fixed defect,0
+824,63.0,Male, VA Long Beach ,asymptomatic,96.0,305.0,FALSE,st-t abnormality,121.0,Y,1.0,upsloping,2.0, reversable defect ,1
+308,31.0,F,Hungary,atypical angina,100.0,219.0,No,ST-T ABNORMALITY,150.0,0,0.0,flat,2.0, normal ,0
+16,57.0,Male,Cleveland,non-anginal,150.0,168.0,False,normal,174.0,N,1.6, upsloping ,0.0,normal,0
+755,52.0,M,VA Long Beach,NON-ANGINAL,122.0,0.0,0,normal,110.0,TRUE,2.0,downsloping,,,2
+634,52.0,M,SWITZERLAND,ASYMPTOMATIC,130.0,0.0,,normal,120.0,No,0.0,flat,0.0,REVERSABLE DEFECT,2
+570,53.0,M,Hungary, asymptomatic ,180.0,285.0,no,st-t abnormality,120.0,TRUE,1.5,flat,2.0,Reversable Defect,1
+747,51.0,Male,Va Long Beach,ASYMPTOMATIC,140.0,0.0,True,st-t abnormality,,,,,,normal,2
+212,38.0,Male,Cleveland,typical angina,120.0,231.0,FALSE,normal,182.0,True,3.8,FLAT,0.0,reversable defect,4
+611,42.0,M,SWITZERLAND,asymptomatic,145.0,0.0,FALSE,Normal,99.0,True,0.0,FLAT,0.0,reversable defect,2
+31,69.0,F,Cleveland,typical angina,140.0,239.0,FALSE,Normal,151.0,False,1.8,upsloping,2.0,normal,0
+284,35.0,M,Cleveland,Atypical Angina,122.0,192.0,0,normal,174.0,0,0.0,upsloping,0.0,normal,0
+144,64.0,1,CLEVELAND,non-anginal,125.0,309.0,FALSE,normal,131.0,Yes,1.8,flat,0.0, reversable defect ,1
+153,67.0,F,Cleveland,non-anginal,115.0,564.0,FALSE, lv hypertrophy ,160.0,No,1.6,flat,0.0,reversable defect,0
+709,66.0,0,Switzerland,Asymptomatic,155.0,0.0,1,Normal,90.0,N,0.0,upsloping,1.0,reversable defect,1
+819,43.0,M,VA Long Beach,asymptomatic,122.0,0.0,False,normal,120.0,No,0.5,upsloping,0.0,reversable defect,1
+516,50.0,F,Hungary,non-anginal,140.0,288.0,No,normal,140.0,TRUE,0.0,downsloping,0.0,reversable defect,1
+65,54.0,male,Cleveland,asymptomatic,120.0,188.0,No, normal ,113.0,False,1.4,Flat,1.0,reversable defect,2
+402,48.0,Male,Hungary,Atypical Angina,130.0,245.0,0,NORMAL,160.0,N,0.0,flat,0.0,,0
+540,48.0,Male,Hungary,asymptomatic,160.0,355.0,FALSE,normal,99.0,1,2.0,FLAT,0.0,,1
+883,57.0,1,Va Long Beach,asymptomatic,156.0,173.0,no,lv hypertrophy,119.0,1,3.0,DOWNSLOPING,0.0,normal,3
+267,52.0,1,Cleveland,asymptomatic,128.0,204.0,1,normal,156.0,True,1.0,flat,0.0,Normal,2
+464,55.0,Male,Hungary,atypical angina,140.0,196.0,No,normal,150.0,N,0.0,upsloping,,reversable defect,0
+344,40.0,M,Hungary,atypical angina,130.0,275.0,0,normal,150.0,N,0.0,flat,0.0,NORMAL,0
+667,58.0,M,Switzerland, asymptomatic ,115.0,0.0,,normal,138.0,No,0.5,upsloping,1.0,reversable defect,1
+904,56.0,1,VA Long Beach,ASYMPTOMATIC,130.0,203.0,True,normal,98.0,0,1.5,flat,1.0,REVERSABLE DEFECT,1
+866,54.0,M,VA Long Beach,atypical angina,,182.0,no,st-t abnormality,138.0,,,flat,0.0,,0
+126,45.0,F,Cleveland,ATYPICAL ANGINA,130.0,234.0,FALSE,lv hypertrophy,175.0,No,0.6, flat ,0.0,normal,0
+731,56.0,M,VA Long Beach,Atypical Angina,126.0,166.0,FALSE,st-t abnormality,140.0,No,0.0,flat,1.0,normal,0
+862,56.0,Male,VA Long Beach,non-anginal,,208.0,yes,st-t abnormality,,,,,0.0,REVERSABLE DEFECT,4
+620,47.0,Male,Switzerland,asymptomatic,110.0,0.0,,ST-T ABNORMALITY,149.0,N,2.1,upsloping,1.0,normal,2
+553,58.0,M, Hungary ,NON-ANGINAL,160.0,211.0,TRUE,st-t abnormality,92.0,False,0.0,,0.0,,1
+501,40.0,1,Hungary,asymptomatic,120.0,466.0,Yes,normal,152.0,Y,1.0,flat,0.0,fixed defect,1
+556,43.0,Male,HUNGARY,asymptomatic,120.0,175.0,No,normal,120.0,TRUE,1.0,flat,0.0,reversable defect,1
+293,44.0,Male,Cleveland,Asymptomatic,120.0,169.0,False,Normal,144.0,1,2.8,downsloping,0.0,fixed defect,2
+108,57.0,M,Cleveland,non-anginal,128.0,229.0,No,lv hypertrophy,150.0,N,0.4,flat,1.0,reversable defect,1
+582,66.0,M,Hungary,asymptomatic,140.0,,False,Normal,94.0,TRUE,1.0,flat,0.0,reversable defect,1
+296,41.0,1,Cleveland,atypical angina,120.0,157.0,0,normal,182.0,False,0.0,UPSLOPING,0.0, normal ,0
+586,47.0,F,Hungary,asymptomatic,120.0,205.0,FALSE,Normal,98.0,Y,2.0,flat,,fixed defect,1
+514,49.0,Male,Hungary,non-anginal,115.0,265.0,No,normal,175.0,N,0.0,upsloping,1.0,,1
+116,41.0,Male,Cleveland,Atypical Angina,135.0,203.0,No,normal,132.0,0,0.0,flat,0.0,fixed defect,0
+454,54.0,Male, Hungary ,Atypical Angina,120.0,246.0,FALSE,normal,110.0,No,0.0,flat,0.0,reversable defect,0
+254,51.0,Female,Cleveland,non-anginal,120.0,295.0,0,lv hypertrophy,157.0,0,0.6,upsloping,0.0,Normal,0
+110,39.0,1,Cleveland,asymptomatic,118.0,219.0,no,normal,140.0,No,1.2,FLAT,0.0,reversable defect,3
+404,48.0,Male,Hungary,non-anginal,110.0,211.0,No,normal,138.0,No,0.0,,0.0,fixed defect,0
+295,63.0,0,Cleveland,asymptomatic,124.0,197.0,0, normal ,136.0,True,0.0,FLAT,0.0,NORMAL,1
+374,44.0,Male,Hungary,asymptomatic,150.0,412.0,no,normal,170.0,FALSE,0.0,downsloping,0.0,normal,0
+748,60.0,Male,VA LONG BEACH,,130.0,186.0,Yes,st-t abnormality,140.0,Y,0.5,Flat,0.0,reversable defect,1
+788,58.0,1,VA Long Beach,ASYMPTOMATIC,120.0,0.0,No,LV HYPERTROPHY,106.0,True,1.5, downsloping ,0.0,reversable defect,1
+887,69.0,M,VA Long Beach,Asymptomatic,122.0,216.0,yes,lv hypertrophy,84.0,TRUE,0.0,flat,0.0,REVERSABLE DEFECT,2
+19,48.0,F,Cleveland,non-anginal,130.0,275.0,FALSE,normal,139.0,0,0.2,UPSLOPING,0.0,normal,0
+787,67.0,M,VA Long Beach, typical angina ,142.0,270.0,yes,normal,125.0,0,2.5,upsloping,,,3
+481,58.0,Male,Hungary,ASYMPTOMATIC,135.0,222.0,0,normal,100.0,No,0.0,Flat,0.0,Normal,0
+533,43.0,M,Hungary,typical angina,120.0,291.0,no,st-t abnormality,155.0,False,0.0,flat,1.0,normal,1
+367,43.0,Female,Hungary,atypical angina,120.0,266.0,FALSE,normal,118.0,0,0.0, upsloping ,0.0,normal,0
+893,67.0,Male,VA Long Beach,asymptomatic,140.0,219.0,No,st-t abnormality,122.0,1,2.0,FLAT,0.0,reversable defect,3
+671,59.0,Male,Switzerland,ASYMPTOMATIC,110.0,0.0,1,normal,94.0,No,0.0, flat ,0.0,fixed defect,3
+708,65.0,1,Switzerland,asymptomatic,160.0,0.0,yes,ST-T ABNORMALITY,122.0,No,,FLAT,0.0, reversable defect ,3
+638,53.0,male,Switzerland,atypical angina,120.0,0.0,FALSE,NORMAL,95.0,No,0.0,flat,0.0,normal,3
+168,54.0,F,Cleveland,atypical angina,132.0,288.0,Yes,LV HYPERTROPHY,159.0,Yes,0.0,Upsloping,1.0,normal,0
+306,29.0,Male,Hungary,atypical angina,140.0,,No,normal,170.0,N,0.0,Upsloping,0.0,normal,0
+369,43.0,F,Hungary,non-anginal,150.0,,FALSE,normal,175.0,0,0.0,flat,,normal,0
+759,58.0,M, VA Long Beach ,asymptomatic,,203.0,TRUE,normal,,,,,0.0,Fixed Defect,1
+456,54.0,1, Hungary ,atypical angina,160.0,305.0,No,NORMAL,175.0,No,0.0, downsloping ,2.0,Normal,0
+173,59.0,Female,Cleveland,asymptomatic,174.0,249.0,FALSE,normal,143.0,Yes,0.0,Flat,0.0,normal,1
+263,60.0,F,Cleveland, typical angina ,150.0,240.0,0, normal ,171.0,N,0.9,upsloping,0.0,normal,0
+811,75.0,M, VA Long Beach ,Asymptomatic,136.0,225.0,no,normal,112.0,TRUE,3.0,flat,2.0,,3
+231,52.0,0,Cleveland,non-anginal,136.0,196.0,No,lv hypertrophy,169.0,0,0.1,flat,0.0,normal,0
+515,49.0,1,HUNGARY,asymptomatic,130.0,206.0,No,NORMAL,170.0,False,0.0,flat,0.0,normal,1
+685,61.0,M,Switzerland,Asymptomatic,130.0,0.0,0, lv hypertrophy ,115.0,FALSE,0.0,Flat,0.0, reversable defect ,3
+215,52.0,1,Cleveland,ASYMPTOMATIC,112.0,230.0,FALSE,NORMAL,160.0,No,0.0,upsloping,1.0,normal,1
+323,36.0,M,Hungary, non-anginal ,150.0,160.0,No,normal,172.0,No,0.0,upsloping,0.0,Normal,0
+843,54.0,M,VA Long Beach,asymptomatic,130.0,202.0,TRUE,normal,112.0,TRUE,2.0,flat,0.0,,1
+539,48.0,M,Hungary,Asymptomatic,160.0,329.0,FALSE,NORMAL,92.0,True,1.5,FLAT,1.0,reversable defect,1
+607,38.0,1,Switzerland,asymptomatic,150.0,0.0,0, normal ,120.0,Yes,,upsloping,0.0,Normal,1
+496,36.0,Male,Hungary,atypical angina,120.0,267.0,No,normal,160.0,No,3.0,flat,0.0,Reversable Defect,1
+559,46.0,Male,Hungary,typical angina,140.0,272.0,yes,Normal,175.0,No,2.0,flat,,reversable defect,1
+133,29.0,1,Cleveland,ATYPICAL ANGINA,130.0,204.0,FALSE,lv hypertrophy,202.0,0,0.0,UPSLOPING,0.0,normal,0
+225,63.0,0,Cleveland,asymptomatic,108.0,269.0,No,normal,169.0,1,1.8,flat,2.0,normal,1
+209,55.0,M,Cleveland,ATYPICAL ANGINA,130.0,262.0,No,normal,155.0,N,0.0,upsloping,0.0, normal ,0
+136,55.0,Female,Cleveland,atypical angina,135.0,250.0,FALSE,lv hypertrophy,161.0,0,1.4,flat,0.0,normal,0
+147,57.0,Male,CLEVELAND,asymptomatic,165.0,289.0,yes,lv hypertrophy,124.0,No,1.0,flat,3.0,Reversable Defect,4
+226,34.0,0,Cleveland,atypical angina,118.0,210.0,FALSE,NORMAL,192.0,N,0.7,upsloping,0.0,normal,0
+675,60.0,Male,Switzerland,NON-ANGINAL,115.0,0.0,No,normal,143.0,FALSE,2.4,UPSLOPING,0.0,,1
+562,49.0,M,Hungary,asymptomatic,130.0,341.0,0,normal,120.0,Yes,1.0,Flat,0.0,reversable defect,1
+779,62.0,Male,VA Long Beach,atypical angina,160.0,0.0,FALSE,normal,,,0.0,flat,0.0,,0
+809,62.0,Male,VA Long Beach,asymptomatic,158.0,210.0,Yes,normal,112.0,Yes,3.0,downsloping,0.0,reversable defect,1
+378,45.0,Male,Hungary, atypical angina ,140.0,224.0,TRUE,normal,122.0,0,0.0,upsloping,,reversable defect,0
+735,57.0,Male,VA Long Beach,asymptomatic,128.0,0.0,1, st-t abnormality ,148.0,Yes,1.0,flat,,,1
+349,41.0,F,HUNGARY,atypical angina,110.0,250.0,False,st-t abnormality,142.0,False,0.0,flat,0.0,,0
+141,59.0,male,Cleveland,atypical angina,140.0,221.0,FALSE,normal,164.0,TRUE,0.0,UPSLOPING,0.0, normal ,0
+272,66.0,1,Cleveland,asymptomatic,160.0,228.0,no,lv hypertrophy,138.0,N,2.3,upsloping,0.0,Fixed Defect,0
+818,62.0,M,VA Long Beach,typical angina,112.0,258.0,No,st-t abnormality,150.0,Yes,1.0,flat,0.0,,1
+701,63.0,Male,Switzerland,asymptomatic,185.0,0.0,FALSE,normal,98.0,Y,0.0,upsloping,0.0, reversable defect ,1
+681,61.0,M,Switzerland,non-anginal,200.0,0.0,False,ST-T ABNORMALITY,70.0,N,0.0,,2.0,normal,3
+421,51.0,0,Hungary,non-anginal,110.0,190.0,0,normal,120.0,N,0.0,,0.0,,0
+587,47.0,M,Hungary,asymptomatic,160.0,291.0,no,St-T Abnormality,158.0,True,3.0,flat,1.0,reversable defect,1
+677,60.0,male,SWITZERLAND,asymptomatic,130.0,0.0,,st-t abnormality,130.0,Y,1.1,downsloping,1.0,NORMAL,1
+412,49.0,M,Hungary,asymptomatic,140.0,,FALSE,normal,130.0,0,0.0,flat,0.0,normal,0
+27,,0,Cleveland,non-anginal,120.0,340.0,FALSE,normal,172.0,FALSE,0.0,upsloping,0.0,NORMAL,0
+802,61.0,Male,VA Long Beach,asymptomatic,146.0,241.0,No,normal,148.0,Yes,3.0, downsloping ,2.0,fixed defect,2
+857,71.0,M,VA Long Beach,NON-ANGINAL,142.0,221.0,no,normal,150.0,,,Upsloping,0.0,normal,3
+156,70.0,M,Cleveland,ASYMPTOMATIC,130.0,322.0,No,lv hypertrophy,109.0,No,2.4, flat ,3.0,normal,1
+777,53.0,Male,VA Long Beach,ASYMPTOMATIC,154.0,0.0,,st-t abnormality,140.0,Yes,1.5,flat,0.0,Normal,2
+585,44.0,Male,HUNGARY,asymptomatic,135.0,491.0,FALSE,NORMAL,135.0,No,0.0,flat,0.0,normal,1
+557,44.0,Male,Hungary,atypical angina,150.0,288.0,0,normal,150.0,1,3.0,flat,1.0,normal,1
+517,50.0,1,Hungary,asymptomatic,145.0,264.0,No,normal,150.0,No,0.0,upsloping,1.0,reversable defect,1
+361,42.0,male,HUNGARY,non-anginal,160.0,147.0,No,NORMAL,146.0,No,0.0,flat,3.0, normal ,0
+615,45.0,Male,Switzerland,non-anginal,110.0,0.0,FALSE,normal,138.0,N,-0.1,UPSLOPING,0.0,normal,0
+288,58.0,Male,Cleveland,atypical angina,125.0,220.0,No,NORMAL,144.0,No,0.4,flat,2.0,reversable defect,0
+102,34.0,Male,Cleveland,typical angina,118.0,182.0,No,Lv Hypertrophy,174.0,No,0.0,UPSLOPING,0.0,normal,0
+309,32.0,F,Hungary,atypical angina,105.0,198.0,FALSE,normal,165.0,False,0.0,flat,0.0,REVERSABLE DEFECT,0
+593,52.0,Male,Hungary,asymptomatic,160.0,331.0,no,NORMAL,94.0,Yes,2.5,Upsloping,,reversable defect,1
+733,62.0,Male,VA Long Beach,asymptomatic,110.0,0.0,No,normal,120.0,TRUE,0.5,flat,0.0,normal,1
+385,46.0,Male,Hungary,non-anginal,150.0,163.0,no,normal,116.0,No,0.0,upsloping,0.0,reversable defect,0
+100,48.0,Male,Cleveland,asymptomatic,122.0,222.0,FALSE,lv hypertrophy,186.0,FALSE,0.0,upsloping,0.0,normal,0
+649,55.0,M,Switzerland,atypical angina,140.0,0.0,,St-T Abnormality,150.0,0,0.2,upsloping,0.0,,0
+259,70.0,1,Cleveland, atypical angina ,156.0,245.0,0,Lv Hypertrophy,143.0,No,0.0,Upsloping,0.0,normal,0
+302,57.0,Female,Cleveland,atypical angina,130.0,236.0,FALSE,LV HYPERTROPHY,174.0,No,0.0,FLAT,1.0,Normal,1
+167,52.0,Male,Cleveland,non-anginal,138.0,223.0,no,normal,169.0,N,0.0, upsloping ,1.0,normal,0
+655,56.0,M,Switzerland,non-anginal,155.0,0.0,No,St-T Abnormality,99.0,0,0.0,flat,0.0, normal ,2
+24,58.0,M,Cleveland,non-anginal,132.0,224.0,No,Lv Hypertrophy,173.0,False,3.2,Upsloping,2.0,reversable defect,3
+477,57.0,Male,HUNGARY,atypical angina,140.0,260.0,yes,normal,140.0,False,0.0,flat,,FIXED DEFECT,0
+205,43.0,M,Cleveland,asymptomatic,110.0,211.0,No,Normal,161.0,False,0.0,upsloping,0.0,reversable defect,0
+34,59.0,male,CLEVELAND,asymptomatic,135.0,234.0,no,normal,161.0,N,0.5,flat,0.0,reversable defect,0
+917,62.0,M,VA Long Beach,Typical Angina,150.0,139.0,No, st-t abnormality ,,True,0.0,flat,1.0,Reversable Defect,0
+500,38.0,M,Hungary,asymptomatic,92.0,117.0,No,NORMAL,134.0,Y,2.5,flat,1.0,,1
+290,56.0,1,Cleveland,atypical angina,120.0,240.0,FALSE,normal,169.0,0,0.0, downsloping ,0.0,normal,0
+568,52.0,1,Hungary,asymptomatic,160.0,246.0,no,St-T Abnormality,82.0,1,4.0,flat,0.0,fixed defect,1
+426,51.0,Male, Hungary ,asymptomatic,130.0,179.0,False,normal,100.0,No,0.0,upsloping,1.0,REVERSABLE DEFECT,0
+10,53.0,1,Cleveland,asymptomatic,140.0,203.0,True,lv hypertrophy,155.0,True,3.1,downsloping,0.0,reversable defect,1
+11,57.0,male,Cleveland,asymptomatic,140.0,192.0,No,normal,148.0,False,0.4,flat,0.0,Fixed Defect,0
+80,58.0,1,Cleveland,asymptomatic,150.0,270.0,No,lv hypertrophy,111.0,Y,0.8, upsloping ,0.0,reversable defect,3
+276,64.0,Male,Cleveland,typical angina,170.0,227.0,No,lv hypertrophy,155.0,No,0.6,FLAT,0.0,reversable defect,0
+119,63.0,male,Cleveland,asymptomatic,130.0,330.0,Yes,Lv Hypertrophy,132.0,Yes,1.8,upsloping,3.0,reversable defect,3
+358,42.0,M,Hungary,atypical angina,120.0,198.0,no,normal,155.0,No,0.0,upsloping,0.0,normal,0
+235,54.0,0,CLEVELAND,non-anginal,160.0,201.0,FALSE,normal,163.0,False,0.0,upsloping,1.0,Normal,0
+422,51.0,female,Hungary,non-anginal,130.0,220.0,FALSE,normal,160.0,Yes,2.0,upsloping,1.0,normal,0
+457,,1,HUNGARY,non-anginal,120.0,217.0,no,normal,137.0,0,0.0,Upsloping,1.0,normal,0
+589,49.0,M,Hungary, asymptomatic ,150.0,222.0,No,normal,122.0,No,2.0,flat,0.0,normal,1
+50,53.0,M,Cleveland,non-anginal,130.0,197.0,Yes,lv hypertrophy,152.0,N,1.2,downsloping,0.0,NORMAL,0
+339,39.0,male,Hungary,atypical angina,190.0,241.0,No,normal,106.0,False,0.0,flat,1.0,REVERSABLE DEFECT,0
+684,61.0,M,Switzerland,asymptomatic,125.0,0.0,no,normal,105.0,Y,0.0, downsloping ,3.0,reversable defect,3
+822,65.0,M,VA Long Beach,asymptomatic,150.0,235.0,No,Normal,120.0,Yes,1.5,FLAT,2.0,normal,3
+145,58.0,Male,CLEVELAND,non-anginal,105.0,240.0,No,lv hypertrophy,154.0,TRUE,0.6,flat,0.0,reversable defect,0
+373,44.0,Male,HUNGARY,atypical angina,130.0,215.0,No,normal,135.0,No,0.0,UPSLOPING,0.0,reversable defect,0
+616,46.0,Male,Switzerland,Asymptomatic,100.0,0.0,No,st-t abnormality,133.0,0,-2.6,flat,0.0,,1
+439,53.0,1,Hungary,atypical angina,140.0,320.0,0,normal,162.0,0,0.0,flat,1.0,NORMAL,0
+113,52.0,M,Cleveland,typical angina,118.0,186.0,0,Lv Hypertrophy,190.0,N,0.0,flat,0.0,fixed defect,0
+468,55.0,M,Hungary,,120.0,270.0,False,normal,140.0,No,0.0,upsloping,1.0,normal,0
+905,57.0,M,VA Long Beach,asymptomatic,130.0,207.0,No,st-t abnormality,96.0,TRUE,1.0,flat,0.0,reversable defect,0
+842,74.0,Male,Va Long Beach,asymptomatic,150.0,258.0,Yes,ST-T ABNORMALITY,130.0,TRUE,4.0,downsloping,1.0,reversable defect,3
+528,65.0,Male,Hungary,asymptomatic,140.0,306.0,yes, normal ,87.0,Yes,1.5,flat,0.0,reversable defect,1
+852,61.0,M,Va Long Beach,Typical Angina,142.0,200.0,yes,st-t abnormality,100.0,No,1.5,downsloping,1.0,reversable defect,3
+576,56.0,1,HUNGARY,asymptomatic,150.0,230.0,no,st-t abnormality,124.0,True,1.5,flat,0.0,,1
+670,59.0,M,Switzerland,non-anginal,125.0,0.0,no,normal,175.0,N,2.6,flat,0.0,normal,1
+605,38.0,M,Switzerland,non-anginal,115.0,0.0,FALSE,normal,128.0,Yes,0.0,FLAT,,Reversable Defect,1
+437,53.0,Female,Hungary,non-anginal,120.0,274.0,No, normal ,130.0,N,0.0,,,reversable defect,0
+318,35.0,Male,Hungary,atypical angina,120.0,308.0,FALSE,lv hypertrophy,180.0,No,0.0,upsloping,,normal,0
+384,46.0,M,Hungary,non-anginal,120.0,230.0,FALSE,normal,150.0,FALSE,0.0,upsloping,2.0,,0
+552,,M,Hungary,asymptomatic,150.0,255.0,No, normal ,92.0,True,3.0,flat,0.0,normal,1
+419,50.0,Male,Hungary,,150.0,215.0,no,normal,140.0,1,0.0,flat,0.0,reversable defect,0
+345,40.0,male,Hungary,atypical angina,140.0,289.0,no,normal,172.0,N,0.0,flat,1.0,normal,0
+775,53.0,M,VA Long Beach,asymptomatic,126.0,0.0,No,normal,106.0,No,0.0,UPSLOPING,0.0,normal,1
+184,59.0,Male,Cleveland,TYPICAL ANGINA,178.0,270.0,no,Lv Hypertrophy,145.0,0,4.2,downsloping,0.0,reversable defect,0
+715,69.0,M,Switzerland,ASYMPTOMATIC,160.0,0.0,no,st-t abnormality,,,,flat,,reversable defect,3
+218,46.0,Female,Cleveland,asymptomatic,138.0,243.0,FALSE,lv hypertrophy,152.0,Yes,0.0,flat,0.0,normal,0
+38,57.0,M,Cleveland,asymptomatic,150.0,276.0,No,LV HYPERTROPHY,112.0,Yes,0.6,FLAT,1.0,Fixed Defect,1
+189,54.0,Male,Cleveland,atypical angina,192.0,283.0,0,lv hypertrophy,195.0,FALSE,0.0,UPSLOPING,1.0, reversable defect ,1
+37,43.0,Male,Cleveland,Asymptomatic,120.0,177.0,No,LV HYPERTROPHY,120.0,1,2.5,flat,0.0,Reversable Defect,3
+624,50.0,Male,Switzerland,asymptomatic,115.0,0.0,FALSE,normal,120.0,Y,0.5,flat,1.0,fixed defect,3
+663,57.0,M,Switzerland,Asymptomatic,140.0,0.0,No,normal,120.0,1,2.0,flat,1.0,fixed defect,2
+660,56.0,Male,Switzerland,asymptomatic,140.0,0.0,no,normal,121.0,Yes,1.8,upsloping,,normal,1
+878,72.0,male, VA Long Beach ,asymptomatic,160.0,,Yes, lv hypertrophy ,130.0,No,1.5,,,normal,2
+234,74.0,Female,Cleveland,atypical angina,120.0,269.0,False,lv hypertrophy,121.0,Yes,0.2,upsloping,1.0,normal,0
+521,54.0,Male,Hungary,asymptomatic,125.0,224.0,no,normal,122.0,No,2.0,flat,0.0,reversable defect,1
+702,64.0,Female,Switzerland,ASYMPTOMATIC,200.0,0.0,FALSE,Normal,140.0,True,1.0,Flat,1.0,normal,3
+771,55.0,M,VA LONG BEACH, non-anginal ,120.0,0.0,FALSE,st-t abnormality,125.0,True,2.5,Flat,0.0,reversable defect,1
+647,54.0,M,Switzerland,asymptomatic,130.0,0.0,,NORMAL,110.0,1,3.0,flat,0.0,reversable defect,3
+66,60.0,M,Cleveland,ASYMPTOMATIC,145.0,282.0,No, lv hypertrophy ,142.0,Y,2.8,flat,2.0,reversable defect,2
+746,69.0,M,Va Long Beach,asymptomatic,130.0,0.0,yes,st-t abnormality,129.0,False,1.0,flat,2.0,fixed defect,2
+164,58.0,Female,Cleveland,ASYMPTOMATIC,100.0,248.0,No,lv hypertrophy,122.0,FALSE,1.0,FLAT,0.0,normal,0
+264,44.0,Male,Cleveland,non-anginal,120.0,226.0,No,Normal,169.0,N,0.0, upsloping ,0.0,normal,0
+601,36.0,M,Switzerland,asymptomatic,110.0,0.0,,normal,125.0,Y,1.0,flat,0.0,FIXED DEFECT,1
+327,37.0,M, Hungary ,atypical angina,130.0,283.0,No,st-t abnormality,98.0,N,0.0,,3.0,,0
+725,66.0,M,VA Long Beach,non-anginal,110.0,213.0,Yes,lv hypertrophy,99.0,TRUE,1.3,Flat,0.0,reversable defect,0
+176,57.0,M,Cleveland,asymptomatic,152.0,274.0,no,normal,88.0,Y,1.2,flat,1.0,REVERSABLE DEFECT,1
+774,56.0,M,Va Long Beach,atypical angina,124.0,224.0,yes,normal,161.0,No,2.0,flat,1.0,reversable defect,0
+503,41.0,Male,Hungary,asymptomatic,120.0,237.0,,NORMAL,138.0,1,1.0,flat,1.0,reversable defect,1
+72,67.0,M,Cleveland, asymptomatic ,125.0,254.0,Yes, normal ,163.0,FALSE,0.2,flat,2.0,reversable defect,3
+133,29.0,1,Cleveland,ATYPICAL ANGINA,130.0,204.0,FALSE,lv hypertrophy,202.0,0,0.0,UPSLOPING,0.0,normal,0
+90,51.0,Female,Cleveland,non-anginal,130.0,256.0,No,lv hypertrophy,149.0,FALSE,0.5, upsloping ,0.0,normal,0
+698,63.0,Male,Switzerland,ASYMPTOMATIC,140.0,0.0,,lv hypertrophy,149.0,0,2.0,upsloping,3.0,reversable defect,2
+322,36.0,M,Hungary,NON-ANGINAL,130.0,209.0,no,Normal,178.0,No,0.0,upsloping,2.0,reversable defect,0
+566,52.0,Male,HUNGARY,asymptomatic,130.0,298.0,0,normal,110.0,TRUE,1.0,flat,0.0,reversable defect,1
+881,62.0,Male,VA Long Beach,asymptomatic,,170.0,no,ST-T ABNORMALITY,120.0,True,3.0,downsloping,0.0,reversable defect,4
+463,55.0,M,Hungary,Atypical Angina,120.0,256.0,Yes,normal,137.0,No,0.0,upsloping,0.0,reversable defect,0
+62,46.0,0,Cleveland,non-anginal,142.0,177.0,FALSE,lv hypertrophy,160.0,Yes,1.4,DOWNSLOPING,0.0,normal,0
+508,47.0,M,Hungary,non-anginal,140.0,193.0,No,normal,145.0,Yes,1.0,flat,0.0,normal,1
+781,51.0,1,Va Long Beach,asymptomatic,,218.0,TRUE,lv hypertrophy,,,,,1.0,reversable defect,0
+825,64.0,M, VA Long Beach ,asymptomatic,130.0,223.0,No,st-t abnormality,128.0,False,0.5,flat,,REVERSABLE DEFECT,0
+442,53.0,Male,HUNGARY,Asymptomatic,130.0,182.0,False,normal,148.0,No,0.0,,0.0,reversable defect,0
+699,63.0,Male,Switzerland,Asymptomatic,150.0,0.0,No,normal,86.0,Yes,2.0,flat,3.0,reversable defect,3
+73,62.0,1,Cleveland,asymptomatic,120.0,267.0,no,normal,99.0,1,1.8,flat,2.0,reversable defect,1
+376,45.0,female,Hungary,atypical angina,180.0,,No,normal,180.0,N,0.0,flat,,fixed defect,0
+271,61.0,M,CLEVELAND,asymptomatic,140.0,207.0,No,lv hypertrophy,138.0,1,1.9,upsloping,1.0,reversable defect,1
+112,56.0,Male,Cleveland,asymptomatic,125.0,249.0,yes,Lv Hypertrophy,144.0,Y,1.2,Flat,1.0,NORMAL,1
+368,43.0,F,Hungary,atypical angina,150.0,186.0,No, normal ,154.0,0,0.0, downsloping ,,reversable defect,0
+474,56.0,male,Hungary,asymptomatic,120.0,85.0,False,normal,140.0,False,0.0,flat,,reversable defect,0
+394,48.0,F,Hungary,atypical angina,120.0,308.0,0,st-t abnormality,,,2.0,upsloping,1.0,Normal,0
+227,47.0,Male,Cleveland,asymptomatic,112.0,204.0,No,Normal,143.0,0,0.1,upsloping,0.0,normal,0
+330,37.0,M, Hungary ,Asymptomatic,130.0,315.0,no,normal,158.0,0,0.0,flat,2.0,normal,0
+494,34.0,M,HUNGARY,typical angina,140.0,156.0,FALSE,normal,180.0,False,0.0,UPSLOPING,,Normal,1
+196,67.0,male,Cleveland, asymptomatic ,100.0,299.0,False,lv hypertrophy,125.0,Yes,0.9,flat,2.0,normal,3
+337,39.0,M,Hungary,atypical angina,120.0,204.0,FALSE,Normal,145.0,0,0.0,,0.0,reversable defect,0
+436,53.0,Female,Hungary,atypical angina,140.0,216.0,0,normal,142.0,TRUE,2.0,flat,2.0,REVERSABLE DEFECT,0
+764,41.0,Male,VA Long Beach,asymptomatic,104.0,0.0,0,ST-T ABNORMALITY,111.0,False,0.0,upsloping,0.0,reversable defect,0
+406,49.0,0, Hungary ,atypical angina,110.0,295.0,no,normal,160.0,No,0.0,,1.0,reversable defect,0
+138,62.0,male,Cleveland,Atypical Angina,120.0,281.0,No,lv hypertrophy,103.0,No,1.4,flat,1.0,REVERSABLE DEFECT,3
+478,58.0,1,Hungary, atypical angina ,130.0,230.0,no,normal,150.0,False,0.0,,0.0,FIXED DEFECT,0
+803,67.0,Male,VA Long Beach,asymptomatic,160.0,384.0,Yes,st-t abnormality,130.0,1,0.0,flat,1.0,Normal,2
+417,50.0,Male,Hungary,atypical angina,170.0,209.0,no,st-t abnormality,116.0,FALSE,0.0,flat,0.0,Fixed Defect,0
+910,68.0,M,VA Long Beach,NON-ANGINAL,134.0,254.0,Yes,Normal,151.0,Yes,0.0,flat,1.0,normal,0
+907,61.0,Male,VA Long Beach,non-anginal,120.0,337.0,0,normal,98.0,Yes,0.0,flat,0.0, reversable defect ,3
+567,52.0,Male,Hungary,asymptomatic,140.0,404.0,no,normal,124.0,Yes,2.0,flat,0.0,,1
+704,64.0,Male,Switzerland,asymptomatic,110.0,0.0,,normal,114.0,Y,1.3,downsloping,0.0,fixed defect,1
+329,37.0,M,Hungary,asymptomatic,120.0,223.0,No,normal,168.0,N,0.0,,0.0,normal,0
+13,56.0,M,Cleveland,NON-ANGINAL,130.0,256.0,TRUE,lv hypertrophy,142.0,1,0.6,Flat,1.0,fixed defect,2
+784,56.0,male,VA Long Beach,non-anginal,170.0,0.0,0,lv hypertrophy,123.0,1,2.5,flat,0.0,normal,4
+840,56.0,Male,VA Long Beach, asymptomatic ,125.0,0.0,no,lv hypertrophy,,,0.0,downsloping,0.0,normal,1
+207,58.0,male,Cleveland,asymptomatic,128.0,259.0,False,lv hypertrophy,130.0,1,3.0,Flat,2.0, reversable defect ,3
+104,71.0,F,Cleveland,NON-ANGINAL,110.0,265.0,Yes,lv hypertrophy,130.0,0,0.0,Upsloping,1.0,Normal,0
+387,46.0,1,Hungary,asymptomatic,110.0,240.0,0,st-t abnormality,140.0,0,0.0,,1.0,normal,0
+310,32.0,1,Hungary,atypical angina,110.0,225.0,No,normal,184.0,FALSE,0.0,FLAT,0.0,normal,0
+492,31.0,Male,HUNGARY,asymptomatic,120.0,270.0,0,normal,153.0,TRUE,1.5,flat,2.0,NORMAL,1
+223,39.0,F,Cleveland,non-anginal,94.0,199.0,no,normal,179.0,No,0.0,upsloping,0.0,normal,0
+154,55.0,M,Cleveland,asymptomatic,160.0,289.0,No,lv hypertrophy,145.0,True,0.8,flat,1.0,reversable defect,4
+181,48.0,1,Cleveland,asymptomatic,124.0,274.0,No,lv hypertrophy,166.0,False,0.5,Flat,0.0,reversable defect,3
+821,68.0,Male,VA Long Beach,non-anginal,150.0,195.0,yes,normal,132.0,N,0.0,flat,3.0,fixed defect,1
+183,42.0,M,Cleveland,typical angina,148.0,244.0,No,lv hypertrophy,178.0,No,0.8,UPSLOPING,2.0,normal,0
+812,40.0,M,VA Long Beach,non-anginal,106.0,240.0,FALSE,normal,80.0,Y,0.0,flat,3.0,reversable defect,0
+332,38.0,male,Hungary,atypical angina,140.0,297.0,No,Normal,150.0,False,0.0, upsloping ,0.0,normal,0
+499,38.0,Male,Hungary,asymptomatic,120.0,282.0,no,normal,170.0,False,0.0,,0.0,Normal,1
+142,59.0,1,Cleveland,typical angina,170.0,288.0,no,lv hypertrophy,159.0,0,0.2,flat,0.0,Reversable Defect,1
+598,32.0,Male,Switzerland,typical angina,95.0,0.0,,normal,127.0,FALSE,0.7,upsloping,1.0,normal,1
+711,67.0,M,Switzerland,TYPICAL ANGINA,145.0,0.0,0,lv hypertrophy,125.0,0,0.0,flat,2.0,normal,2
+472,56.0,male,HUNGARY,Non-Anginal,130.0,,0,normal,114.0,No,0.0,flat,1.0,normal,0
+594,54.0,F,Hungary,non-anginal,130.0,294.0,0,st-t abnormality,100.0,1,0.0,flat,1.0,REVERSABLE DEFECT,1
+873,38.0,1,VA Long Beach,asymptomatic,110.0,289.0,FALSE,normal,105.0,Yes,1.5,downsloping,0.0,fixed defect,1
+317,35.0,Female,Hungary,asymptomatic,140.0,167.0,False,normal,150.0,FALSE,0.0,flat,0.0,reversable defect,0
+211,37.0,0,CLEVELAND,Non-Anginal,120.0,215.0,no,NORMAL,170.0,No,0.0,UPSLOPING,0.0,normal,0
+438,53.0,1,HUNGARY,atypical angina,120.0,,No,Normal,132.0,No,0.0,flat,0.0,fixed defect,0
+143,52.0,Male,Cleveland,ATYPICAL ANGINA,128.0,205.0,True,normal,184.0,0,0.0, upsloping ,0.0,normal,0
+3,67.0,M,Cleveland,Asymptomatic,120.0,229.0,False,Lv Hypertrophy,129.0,Yes,2.6,flat,2.0,reversable defect,1
+363,43.0,F,HUNGARY,typical angina,100.0,223.0,No,normal,142.0,FALSE,0.0,upsloping,1.0,Reversable Defect,0
+5,41.0,0,Cleveland,atypical angina,130.0,204.0,0,Lv Hypertrophy,172.0,0,1.4,Upsloping,0.0,normal,0
+435,53.0,Female,Hungary,atypical angina,113.0,468.0,,NORMAL,127.0,N,0.0,upsloping,2.0,reversable defect,0
+874,55.0,male,VA Long Beach,asymptomatic,158.0,217.0,0,normal,110.0,Yes,2.5, flat ,,fixed defect,1
+282,47.0,M,Cleveland,non-anginal,130.0,253.0,no,Normal,179.0,N,0.0,upsloping,0.0,normal,0
+619,47.0,M,Switzerland,non-anginal,155.0,0.0,No,Normal,118.0,TRUE,1.0,flat,3.0,normal,3
+203,57.0,Male,Cleveland,non-anginal,150.0,126.0,Yes,normal,173.0,No,0.2,upsloping,1.0,reversable defect,0
+303,38.0,M,Cleveland,non-anginal,138.0,175.0,No, normal ,173.0,False,0.0,upsloping,0.0,NORMAL,0
+513,49.0,F,Hungary,non-anginal,160.0,180.0,0,Normal,156.0,False,1.0,Flat,0.0,reversable defect,1
+366,43.0,0,Hungary,atypical angina,120.0,249.0,No,st-t abnormality,176.0,FALSE,0.0,,0.0,normal,0
+359,42.0,M,Hungary,atypical angina,150.0,268.0,No,NORMAL,136.0,No,0.0,flat,2.0,normal,0
+859,53.0,M,VA LONG BEACH,non-anginal,155.0,175.0,yes,st-t abnormality,160.0,FALSE,0.0,,0.0,fixed defect,0
+460,55.0,Female,Hungary,ATYPICAL ANGINA,110.0,344.0,No,st-t abnormality,160.0,0,0.0,FLAT,0.0,Reversable Defect,0
+372,44.0,M,HUNGARY,atypical angina,120.0,184.0,FALSE,NORMAL,142.0,0,1.0,FLAT,0.0,reversable defect,0
+541,,M, Hungary ,asymptomatic,130.0,233.0,No,Normal,121.0,TRUE,2.0,flat,1.0,reversable defect,1
+613,43.0,M,Switzerland,asymptomatic,115.0,0.0,FALSE,normal,145.0,True,2.0,Flat,2.0,reversable defect,4
+379,45.0,M,Hungary,non-anginal,135.0,,False, normal ,110.0,No,0.0,Flat,3.0,fixed defect,0
+232,55.0,F,Cleveland,asymptomatic,180.0,327.0,No,st-t abnormality,117.0,TRUE,3.4,flat,0.0,Normal,2
+238,46.0,male,Cleveland,asymptomatic,120.0,249.0,No,lv hypertrophy,144.0,No,0.8,upsloping,0.0,reversable defect,1
+867,59.0,1, VA Long Beach ,ASYMPTOMATIC,140.0,274.0,No,Normal,154.0,TRUE,2.0,flat,,fixed defect,0
+172,53.0,M,Cleveland,asymptomatic,142.0,226.0,no,lv hypertrophy,111.0,1,0.0,upsloping,0.0,reversable defect,0
+274,71.0,Female, Cleveland ,asymptomatic,112.0,149.0,no,normal,125.0,N,1.6,flat,0.0,NORMAL,0
+778,60.0,Male,Va Long Beach,non-anginal,,316.0,TRUE,st-t abnormality,,Yes,,upsloping,2.0,reversable defect,3
+846,76.0,Male,VA Long Beach,non-anginal,104.0,,No,lv hypertrophy,120.0,False,3.5,downsloping,1.0,reversable defect,4
+475,57.0,F,Hungary,typical angina,130.0,308.0,no, normal ,98.0,False,1.0,flat,1.0,reversable defect,0
+195,68.0,F,Cleveland,non-anginal,120.0,211.0,0,lv hypertrophy,115.0,False,1.5,Flat,0.0,normal,0
+756,64.0,1,VA Long Beach,ASYMPTOMATIC,144.0,0.0,FALSE,St-T Abnormality,122.0,Yes,1.0,Flat,2.0,normal,3
+103,57.0,F,Cleveland,ASYMPTOMATIC,128.0,303.0,FALSE,lv hypertrophy,159.0,False,0.0,Upsloping,1.0,normal,0
+845,62.0,1,VA Long Beach,Non-Anginal,,204.0,no,st-t abnormality,,,,upsloping,2.0,reversable defect,1
+210,62.0,F,Cleveland,asymptomatic,150.0,244.0,No,Normal,154.0,Y,1.4,flat,0.0,normal,1
+163,54.0,F,Cleveland,non-anginal,110.0,214.0,No,Normal,158.0,False,1.6,flat,0.0,normal,0
+564,51.0,M,HUNGARY,non-anginal,135.0,160.0,No,normal,150.0,No,2.0,flat,,normal,1
+608,40.0,1,Switzerland,asymptomatic,95.0,0.0,, st-t abnormality ,144.0,No,0.0,upsloping,,reversable defect,2
+88,53.0,0,CLEVELAND,non-anginal,128.0,216.0,FALSE,lv hypertrophy,115.0,False,0.0,upsloping,0.0,normal,0
+678,60.0,Male,Switzerland,asymptomatic,135.0,0.0,No, normal ,63.0,TRUE,0.5,Upsloping,,reversable defect,3
+398,48.0,F,HUNGARY,asymptomatic,108.0,163.0,0,normal,175.0,N,2.0,upsloping,0.0,reversable defect,0
+453,54.0,M,HUNGARY,atypical angina,120.0,238.0,No,normal,154.0,N,0.0,upsloping,0.0,REVERSABLE DEFECT,0
+191,50.0,1,Cleveland,non-anginal,129.0,196.0,False,normal,163.0,N,0.0,Upsloping,0.0,normal,0
+469,55.0,Male,Hungary,asymptomatic,140.0,229.0,No,normal,110.0,Y,0.5,flat,0.0,normal,0
+179,43.0,M,Cleveland, non-anginal ,130.0,315.0,FALSE,Normal,162.0,False,1.9,upsloping,1.0,Normal,0
+512,48.0,M,Hungary,asymptomatic,160.0,268.0,No,Normal,103.0,Yes,1.0,Flat,0.0,fixed defect,1
+712,68.0,M,SWITZERLAND,ASYMPTOMATIC,135.0,0.0,0,st-t abnormality,120.0,1,0.0,upsloping,2.0,reversable defect,3
+45,61.0,0,CLEVELAND,asymptomatic,130.0,330.0,0,lv hypertrophy,169.0,N,0.0,upsloping,0.0,normal,1
+29,43.0,Male,Cleveland,asymptomatic,150.0,247.0,no, normal ,171.0,N,1.5,Upsloping,0.0,normal,0
+393,47.0,Male,Hungary,asymptomatic,140.0,276.0,True,normal,125.0,True,0.0,flat,1.0,,0
+913,53.0,male,VA Long Beach,asymptomatic,144.0,300.0,TRUE,st-t abnormality,128.0,Yes,1.5,FLAT,3.0,normal,3
+710,66.0,male,Switzerland,asymptomatic,150.0,0.0,FALSE,normal,108.0,Yes,2.0,FLAT,1.0,reversable defect,3
+810,55.0,M,VA LONG BEACH,non-anginal,,245.0,True,st-t abnormality,,,, flat ,0.0,normal,1
+637,52.0,M,Switzerland,asymptomatic,95.0,0.0,, normal ,82.0,Yes,,,2.0,normal,2
+233,49.0,Male, Cleveland ,non-anginal,118.0,149.0,No,lv hypertrophy,126.0,0,0.8,upsloping,3.0,normal,1
+520,54.0,Male,Hungary,asymptomatic,125.0,216.0,False,normal,140.0,0,0.0,upsloping,2.0,reversable defect,1
+837,55.0,male,VA Long Beach,Asymptomatic,116.0,186.0,Yes,st-t abnormality,102.0,0,0.0, flat ,0.0,reversable defect,2
+470,56.0,,HUNGARY,non-anginal,130.0,219.0,0,St-T Abnormality,164.0,0,0.0,flat,0.0,Reversable Defect,0
+794,54.0,Male,VA Long Beach,asymptomatic,136.0,220.0,False,normal,140.0,1,3.0,flat,2.0,reversable defect,3
+676,60.0,M,Switzerland,ASYMPTOMATIC,125.0,0.0,False,normal,110.0,N,0.1,UPSLOPING,2.0,REVERSABLE DEFECT,3
+440,53.0,M,Hungary, non-anginal ,120.0,195.0,No,normal,140.0,0,0.0, flat ,0.0,,0
+217,46.0,female,Cleveland,Atypical Angina,105.0,204.0,No,NORMAL,172.0,No,0.0,Upsloping,0.0,normal,0
+399,48.0,0, Hungary ,asymptomatic,120.0,254.0,No,ST-T ABNORMALITY,110.0,0,0.0,,2.0,normal,0
+886,48.0,Male,VA Long Beach,ASYMPTOMATIC,140.0,,False,normal,159.0,TRUE,1.5,upsloping,2.0,normal,3
+274,71.0,Female, Cleveland ,asymptomatic,112.0,149.0,no,normal,125.0,N,1.6,flat,0.0,NORMAL,0
+636,52.0,M,Switzerland,asymptomatic,165.0,0.0,,Normal,122.0,Y,1.0,Upsloping,0.0,REVERSABLE DEFECT,2
+542,52.0,M,Hungary,asymptomatic,120.0,182.0,FALSE,normal,150.0,FALSE,0.0,Flat,2.0,normal,1
+672,59.0,1,Switzerland,asymptomatic,120.0,0.0,FALSE,normal,115.0,No,0.0,flat,1.0,Normal,2
+498,38.0,M,HUNGARY,Asymptomatic,110.0,196.0,No,normal,166.0,FALSE,0.0,,1.0,REVERSABLE DEFECT,1
+44,59.0,M,Cleveland,non-anginal,150.0,212.0,True,normal,157.0,N,1.6,upsloping,0.0,normal,0
+466,55.0,1,Hungary,non-anginal,110.0,277.0,FALSE,Normal,160.0,N,0.0,,1.0, normal ,0
+669,58.0,1,Switzerland,asymptomatic,170.0,0.0,,ST-T ABNORMALITY,105.0,Y,0.0,,0.0,normal,1
+430,52.0,Female,Hungary,Asymptomatic,130.0,180.0,no,normal,140.0,Yes,1.5,FLAT,0.0,normal,0
+571,54.0,Male,Hungary,asymptomatic,140.0,216.0,FALSE,normal,105.0,N,1.5,flat,0.0,normal,1
+721,63.0,Male,VA Long Beach,ASYMPTOMATIC,140.0,260.0,no,st-t abnormality,112.0,TRUE,3.0,Flat,2.0,Normal,2
+229,54.0,male,Cleveland,Asymptomatic,110.0,206.0,FALSE,lv hypertrophy,108.0,1,0.0, flat ,1.0,NORMAL,3
+579,59.0,male, Hungary ,asymptomatic,130.0,,0,normal,125.0,0,0.0,Downsloping,, normal ,1
+6,56.0,M,Cleveland,atypical angina,120.0,236.0,FALSE,normal,178.0,FALSE,0.8,upsloping,0.0,normal,0
+262,58.0,Female,Cleveland,atypical angina,136.0,319.0,TRUE,lv hypertrophy,152.0,0,0.0,upsloping,2.0,normal,3
+760,59.0,1,VA Long Beach,Asymptomatic,154.0,0.0,0,St-T Abnormality,131.0,True,1.5,upsloping,0.0,reversable defect,0
+899,58.0,M,VA Long Beach,asymptomatic,160.0,256.0,1,Lv Hypertrophy,113.0,True,1.0,Upsloping,3.0,,3
+848,70.0,male,Va Long Beach,ASYMPTOMATIC,170.0,192.0,no,St-T Abnormality,129.0,1,3.0,downsloping,2.0,reversable defect,2
+631,51.0,M,Switzerland,asymptomatic,130.0,0.0,,st-t abnormality,163.0,0,0.0,flat,0.0,reversable defect,1
+906,61.0,M,Va Long Beach,NON-ANGINAL,,284.0,No,normal,,No,,Flat,0.0,,1
+319,35.0,Male,Hungary,atypical angina,150.0,264.0,False,normal,168.0,No,0.0,flat,1.0,normal,0
+118,,Female,Cleveland,Asymptomatic,138.0,183.0,0,normal,182.0,False,1.4, upsloping ,0.0,normal,0
+716,70.0,M, Switzerland ,asymptomatic,115.0,0.0,No,st-t abnormality,92.0,Yes,0.0,flat,2.0,reversable defect,1
+869,57.0,Male,VA Long Beach,asymptomatic,144.0,270.0,TRUE,st-t abnormality,160.0,Y,2.0,flat,,,3
+828,59.0,Male,VA Long Beach,asymptomatic,124.0,,0,normal,117.0,TRUE,1.0,flat,1.0,,1
+801,58.0,M,VA LONG BEACH,asymptomatic,132.0,458.0,1,normal,69.0,N,1.0,downsloping,0.0,fixed defect,0
+313,34.0,female, Hungary , atypical angina ,130.0,161.0,FALSE,normal,190.0,N,0.0,,1.0,reversable defect,0
+495,35.0,1,HUNGARY,atypical angina,110.0,257.0,0,normal,140.0,False,0.0,upsloping,0.0,Normal,1
+527,63.0,M,Hungary,ASYMPTOMATIC,150.0,223.0,0,NORMAL,115.0,False,0.0,flat,2.0,normal,1
+76,65.0,0,CLEVELAND,non-anginal,160.0,360.0,FALSE,lv hypertrophy,151.0,N,0.8,upsloping,0.0,normal,0
+174,62.0,F,CLEVELAND,asymptomatic,140.0,394.0,no,lv hypertrophy,157.0,No,1.2, flat ,0.0,NORMAL,0
+888,69.0,M,VA Long Beach,non-anginal,,271.0,FALSE,lv hypertrophy,140.0,,3.0,upsloping,0.0,normal,0
+52,65.0,M,Cleveland,asymptomatic,120.0,177.0,FALSE,normal,140.0,FALSE,0.4,Upsloping,0.0,REVERSABLE DEFECT,0
+572,55.0,Male,Hungary,TYPICAL ANGINA,140.0,295.0,no,,136.0,0,0.0,upsloping,1.0,,1
+390,47.0,Female,Hungary,non-anginal,130.0,,False, normal ,145.0,No,2.0,flat,1.0,reversable defect,0
+584,43.0,Male,Hungary,asymptomatic,140.0,288.0,No,NORMAL,135.0,TRUE,2.0,Flat,1.0,reversable defect,1
+719,73.0,F,SWITZERLAND,non-anginal,160.0,0.0,no,st-t abnormality,121.0,0,0.0,upsloping,2.0,normal,1
+320,36.0,Male, Hungary ,atypical angina,120.0,166.0,No,normal,180.0,No,0.0,upsloping,0.0,,0
+314,34.0,Male,Hungary,atypical angina,150.0,214.0,no,st-t abnormality,168.0,FALSE,0.0,,2.0,normal,0
+834,72.0,M,VA LONG BEACH,Asymptomatic,158.0,211.0,FALSE,Normal,,,0.0,flat,0.0,,1
+758,60.0,1, VA Long Beach ,asymptomatic,120.0,0.0,False,normal,133.0,Yes,2.0,upsloping,0.0,REVERSABLE DEFECT,0
+236,54.0,Male, Cleveland ,ASYMPTOMATIC,122.0,286.0,No,lv hypertrophy,116.0,True,3.2,flat,2.0, normal ,3
+221,41.0,Female,Cleveland,non-anginal,112.0,268.0,no,Lv Hypertrophy,172.0,Yes,0.0,upsloping,0.0,NORMAL,0
+519,52.0,1,Hungary,Asymptomatic,130.0,225.0,No,normal,120.0,Y,2.0,flat,0.0,normal,1
+682,61.0,Male,Switzerland,Asymptomatic,105.0,0.0,,Normal,110.0,Yes,1.5,UPSLOPING,,reversable defect,1
+561,48.0,0,Hungary,ASYMPTOMATIC,138.0,214.0,No,normal,108.0,1,1.5,flat,,Reversable Defect,1
+569,53.0,,Hungary,NON-ANGINAL,145.0,518.0,No,normal,130.0,FALSE,0.0,,0.0,normal,1
+388,46.0,M,Hungary,asymptomatic,180.0,280.0,no,st-t abnormality,120.0,No,0.0,,2.0,normal,0
+94,44.0,F,Cleveland,non-anginal,108.0,141.0,FALSE,normal,175.0,0,0.6,flat,0.0,normal,0
+800,64.0,Female,VA Long Beach,asymptomatic,142.0,276.0,No,normal,140.0,TRUE,1.0,FLAT,1.0,Reversable Defect,1
+882,67.0,M,VA Long Beach,asymptomatic,,369.0,FALSE,normal,,,0.0,FLAT,2.0,normal,3
+400,48.0,F,HUNGARY,asymptomatic,150.0,227.0,No,Normal,130.0,TRUE,1.0,flat,0.0,reversable defect,0
+187,42.0,1,CLEVELAND,Non-Anginal,120.0,240.0,TRUE,normal,194.0,No,0.8,downsloping,0.0, reversable defect ,0
+629,51.0,M,Switzerland,asymptomatic,120.0,0.0,True,normal,104.0,FALSE,0.0,flat,0.0,normal,3
+726,66.0,M,VA Long Beach,non-anginal,120.0,0.0,False,st-t abnormality,120.0,FALSE,-0.5,upsloping,0.0,normal,0
+149,45.0,Male,Cleveland,Atypical Angina,128.0,308.0,no,lv hypertrophy,170.0,No,0.0,upsloping,0.0,NORMAL,0
+539,48.0,M,Hungary,Asymptomatic,160.0,329.0,FALSE,NORMAL,92.0,True,1.5,FLAT,1.0,reversable defect,1
+483,59.0,Male,Hungary,Atypical Angina,140.0,287.0,False,normal,150.0,False,0.0,Flat,0.0,,0
+773,62.0,Male,VA Long Beach,Asymptomatic,152.0,153.0,no,st-t abnormality,97.0,Yes,1.6,upsloping,0.0,reversable defect,2
+250,62.0,Male,CLEVELAND,ATYPICAL ANGINA,128.0,208.0,TRUE,lv hypertrophy,140.0,No,0.0,upsloping,0.0,normal,0
+341,39.0,1,Hungary,non-anginal,160.0,147.0,yes,Normal,160.0,FALSE,0.0,upsloping,1.0,FIXED DEFECT,0
+563,49.0,M,Hungary,Asymptomatic,140.0,234.0,FALSE,normal,140.0,Yes,1.0,FLAT,1.0,,1
+201,50.0,Female,CLEVELAND, asymptomatic ,110.0,254.0,No,lv hypertrophy,159.0,No,0.0,UPSLOPING,0.0,normal,0
+92,62.0,Female,Cleveland,ASYMPTOMATIC,160.0,164.0,no,lv hypertrophy,145.0,0,6.2,downsloping,3.0,reversable defect,3
+443,53.0,1,Hungary,asymptomatic,140.0,243.0,No,Normal,155.0,0,0.0,Upsloping,,reversable defect,0
+895,63.0,,VA Long Beach,atypical angina,120.0,165.0,FALSE,st-t abnormality,,,,Flat,0.0,fixed defect,0
+281,57.0,1,Cleveland,ASYMPTOMATIC,110.0,335.0,no, normal ,143.0,Yes,3.0,flat,1.0,reversable defect,2
+411,49.0,M,Hungary,ASYMPTOMATIC,120.0,297.0,no,normal,132.0,FALSE,1.0,flat,0.0,,0
+558,44.0,M,Hungary,ASYMPTOMATIC,130.0,290.0,False,normal,100.0,Y,2.0,FLAT,,normal,1
+841,62.0,Male,VA LONG BEACH,non-anginal,160.0,0.0,Yes,st-t abnormality,179.0,,,flat,0.0,,2
+336,39.0,M,Hungary,atypical angina,120.0,200.0,No,normal,160.0,True,1.0,FLAT,,reversable defect,0
+792,57.0,M,VA Long Beach,ASYMPTOMATIC,140.0,214.0,no,st-t abnormality,144.0,True,2.0,flat,0.0, fixed defect ,2
+554,58.0,Male,Hungary,asymptomatic,130.0,263.0,FALSE,normal,140.0,Yes,2.0,flat,1.0,reversable defect,1
+838,63.0,Male,VA LONG BEACH,asymptomatic,110.0,252.0,FALSE,st-t abnormality,140.0,True,2.0,flat,0.0,fixed defect,2
+507,46.0,M,HUNGARY,asymptomatic,120.0,277.0,no,normal,125.0,Y,1.0,Flat,1.0,Reversable Defect,1
+680,60.0,M,SWITZERLAND,asymptomatic,160.0,0.0,,Normal,149.0,N,0.4,flat,1.0,,1
+686,61.0,Male,Switzerland,asymptomatic,130.0,0.0,,NORMAL,77.0,FALSE,2.5,flat,1.0,REVERSABLE DEFECT,3
+93,62.0,1,Cleveland,non-anginal,130.0,231.0,No,normal,146.0,No,1.8,flat,3.0,reversable defect,0
+705,65.0,Male,Switzerland,asymptomatic,115.0,0.0,FALSE,NORMAL,93.0,Yes,0.0,flat,2.0,reversable defect,1
+783,57.0,M,VA LONG BEACH,asymptomatic,130.0,311.0,no,St-T Abnormality,148.0,Yes,2.0,flat,0.0,reversable defect,1
+826,61.0,M,VA Long Beach,asymptomatic,120.0,282.0,0,st-t abnormality,135.0,True,4.0,downsloping,3.0,fixed defect,3
+279,57.0,M,CLEVELAND,Atypical Angina,154.0,232.0,FALSE,lv hypertrophy,164.0,No,0.0,upsloping,1.0,normal,1
+280,58.0,0,Cleveland,ASYMPTOMATIC,130.0,197.0,0,normal,131.0,0,0.6,flat,0.0,NORMAL,0
+338,39.0,,Hungary,Atypical Angina,130.0,,No,normal,120.0,FALSE,0.0,FLAT,0.0,normal,0
+228,67.0,0,Cleveland,non-anginal,152.0,277.0,No,normal,172.0,No,0.0, upsloping ,1.0,normal,0
+9,63.0,Male,Cleveland,asymptomatic,130.0,254.0,FALSE,Lv Hypertrophy,147.0,No,1.4,Flat,1.0,reversable defect,2
+86,44.0,male,Cleveland,non-anginal,140.0,235.0,0,lv hypertrophy,180.0,No,0.0,UPSLOPING,0.0,normal,0
+550,55.0,M,Hungary,Asymptomatic,140.0,268.0,False,normal,128.0,Yes,1.5,Flat,0.0,fixed defect,1
+687,61.0,M,Switzerland, asymptomatic ,150.0,0.0,No,Normal,105.0,Yes,0.0,FLAT,1.0,reversable defect,1
+876,69.0,male,Va Long Beach,asymptomatic,,,TRUE,normal,120.0,FALSE,0.0,flat,0.0,reversable defect,2
+97,59.0,1, Cleveland ,ASYMPTOMATIC,110.0,239.0,False,lv hypertrophy,142.0,Y,1.2,flat,1.0,reversable defect,2
+342,39.0,Male,HUNGARY,asymptomatic,110.0,273.0,No,normal,132.0,No,0.0,flat,0.0,,0
+122,63.0,0,Cleveland,asymptomatic,150.0,407.0,FALSE,lv hypertrophy,154.0,No,4.0,flat,3.0, reversable defect ,4
+157,51.0,M,Cleveland,asymptomatic,140.0,299.0,FALSE,normal,173.0,Yes,1.6,upsloping,0.0,reversable defect,1
+679,60.0,M,Switzerland,asymptomatic,160.0,0.0,no,st-t abnormality,99.0,1,0.5,flat,2.0,Reversable Defect,3
+577,56.0,Male,Hungary,asymptomatic,170.0,388.0,No,st-t abnormality,122.0,TRUE,2.0,flat,0.0,reversable defect,1
+612,43.0,Male,Switzerland,asymptomatic,100.0,0.0,,normal,122.0,No,1.5,downsloping,,,3
+471,56.0,Male, Hungary ,Atypical Angina,130.0,184.0,no,normal,100.0,N,0.0,,,normal,0
+294,63.0,M,Cleveland,asymptomatic,140.0,187.0,FALSE,LV HYPERTROPHY,144.0,TRUE,4.0,UPSLOPING,2.0,reversable defect,2
+743,63.0,M,VA Long Beach,non-anginal,130.0,0.0,False,st-t abnormality,111.0,Y,0.0,Downsloping,,normal,3
+798,51.0,M,VA Long Beach, non-anginal ,,339.0,FALSE,normal,113.0,,,downsloping,1.0,REVERSABLE DEFECT,3
+165,48.0,male,Cleveland,non-anginal,124.0,255.0,Yes,Normal,175.0,No,0.0,upsloping,2.0,normal,0
+674,59.0,Male,Switzerland,ASYMPTOMATIC,135.0,0.0,FALSE,normal,115.0,TRUE,1.0,FLAT,0.0,reversable defect,1
+283,55.0,Female,CLEVELAND,asymptomatic,128.0,205.0,No,st-t abnormality,130.0,TRUE,2.0,flat,1.0,reversable defect,3
+365,43.0,Female,Hungary,atypical angina,120.0,215.0,FALSE,st-t abnormality,175.0,0,0.0,,0.0,reversable defect,0
+311,32.0,1,Hungary,atypical angina,125.0,254.0,FALSE,normal,155.0,No,0.0,Flat,,normal,0
+511,48.0,Male,Hungary,asymptomatic,120.0,260.0,0,normal,115.0,No,2.0,flat,2.0,normal,1
+180,53.0,Male,Cleveland,non-anginal,130.0,246.0,yes,lv hypertrophy,173.0,No,0.0,upsloping,3.0,NORMAL,0
+70,46.0,1,Cleveland,Non-Anginal,150.0,231.0,0,normal,147.0,0,3.6,flat,0.0,normal,1
+849,61.0,0,VA Long Beach,atypical angina,140.0,298.0,1,normal,120.0,Yes,0.0,,0.0,reversable defect,0
+815,60.0,Male,Va Long Beach,ASYMPTOMATIC,,195.0,False,normal,,,,flat,2.0, reversable defect ,0
+617,46.0,male,Switzerland,asymptomatic,115.0,0.0,No,normal,113.0,Y,1.5,flat,0.0, reversable defect ,1
+863,58.0,Male,VA Long Beach,non-anginal,,232.0,FALSE,st-t abnormality,,,0.8,flat,0.0,reversable defect,2
+59,54.0,M,Cleveland, non-anginal ,125.0,273.0,No, lv hypertrophy ,152.0,False,0.5, downsloping ,1.0,normal,0
+805,65.0,Male,VA Long Beach,asymptomatic,136.0,248.0,no,normal,140.0,Yes,4.0,Downsloping,2.0,normal,4
+908,58.0,Male,VA Long Beach,non-anginal,150.0,219.0,0,st-t abnormality,118.0,TRUE,0.0,flat,3.0,normal,2
+266,42.0,Male,Cleveland,asymptomatic,136.0,315.0,False,normal,125.0,1,1.8,FLAT,0.0,fixed defect,2
+817,35.0,M,VA Long Beach,Non-Anginal,,161.0,no,ST-T ABNORMALITY,,Yes,,upsloping,0.0,,0
+919,58.0,Male,VA Long Beach,,140.0,385.0,yes,lv hypertrophy,,No,,upsloping,0.0,,0
+381,45.0,M,Hungary,ASYMPTOMATIC,140.0,224.0,0,Normal,144.0,No,0.0,,2.0,reversable defect,0
+829,55.0,M,Va Long Beach,asymptomatic,150.0,160.0,FALSE,st-t abnormality,150.0,0,0.0,upsloping,,,0
+692,62.0,male,Switzerland,typical angina,120.0,0.0,yes,lv hypertrophy,134.0,FALSE,-0.8,flat,2.0,Normal,1
+657,56.0,M,Switzerland,asymptomatic,120.0,0.0,No,st-t abnormality,100.0,TRUE,-1.0,downsloping,0.0,REVERSABLE DEFECT,2
+148,41.0,male,Cleveland,non-anginal,112.0,250.0,0,normal,179.0,False,0.0,upsloping,0.0,NORMAL,0
+252,58.0,Male,Cleveland,asymptomatic,146.0,218.0,no,normal,105.0,FALSE,2.0,flat,1.0,reversable defect,1
+700,63.0,Male,Switzerland,asymptomatic,150.0,0.0,,st-t abnormality,154.0,FALSE,3.7,upsloping,0.0,NORMAL,3
+789,65.0,Male,VA Long Beach,asymptomatic,,0.0,0,normal,,,,upsloping,2.0,NORMAL,1
+213,41.0,male,Cleveland,non-anginal,130.0,214.0,No,lv hypertrophy,168.0,No,2.0,flat,0.0,normal,0
+441,53.0,1,Hungary,asymptomatic,124.0,260.0,No,st-t abnormality,112.0,Y,3.0,flat,1.0, reversable defect ,0
+799,60.0,Male,Va Long Beach,asymptomatic,142.0,216.0,False,normal,110.0,1,2.5,flat,2.0,reversable defect,2
+331,38.0,F,Hungary, atypical angina ,120.0,275.0,FALSE,NORMAL,129.0,False,0.0, flat ,0.0,Normal,0
+707,65.0,M,Switzerland,asymptomatic,155.0,0.0,0,normal,154.0,0,1.0,upsloping,3.0, reversable defect ,0
+277,66.0,F,Cleveland,non-anginal,146.0,278.0,FALSE,lv hypertrophy,152.0,FALSE,0.0,flat,1.0,normal,0
+724,55.0,M,VA LONG BEACH,Asymptomatic,142.0,228.0,No,st-t abnormality,149.0,Yes,2.5,upsloping,2.0,reversable defect,1
+713,68.0,1,Switzerland, asymptomatic ,145.0,0.0,,Normal,136.0,0,1.8,upsloping,1.0,reversable defect,1
+599,34.0,1,Switzerland,asymptomatic,115.0,0.0,no,,154.0,N,0.2,Upsloping,0.0,reversable defect,1
+730,60.0,M,VA Long Beach,ATYPICAL ANGINA,160.0,267.0,TRUE,st-t abnormality,157.0,False,0.5,flat,0.0,reversable defect,1
+449,54.0,female,Hungary,atypical angina,150.0,230.0,0,NORMAL,130.0,0,0.0,upsloping,0.0,,0
+916,54.0,Female,VA Long Beach,asymptomatic,127.0,333.0,TRUE,st-t abnormality,154.0,False,0.0,upsloping,0.0,,1
+633,51.0,M,Switzerland,asymptomatic,95.0,0.0,,normal,126.0,No,2.2,flat,0.0,,2
+525,59.0,0,Hungary,asymptomatic,130.0,338.0,Yes,ST-T ABNORMALITY,130.0,Yes,1.5,flat,0.0,fixed defect,1
+304,28.0,1,Cleveland,atypical angina,130.0,132.0,No,lv hypertrophy,185.0,FALSE,0.0,,3.0,reversable defect,0
+488,61.0,female,Hungary,asymptomatic,130.0,294.0,FALSE,st-t abnormality,120.0,Y,1.0,flat,1.0,normal,0
+665,57.0,Male,Switzerland,asymptomatic,160.0,0.0,,normal,98.0,Yes,2.0,flat,0.0,reversable defect,2
+753,63.0,Male,VA Long Beach,asymptomatic,160.0,230.0,1,normal,105.0,1,1.0, flat ,1.0,NORMAL,3
+20,49.0,M,Cleveland,atypical angina,130.0,266.0,no,normal,171.0,FALSE,0.6,upsloping,0.0,normal,0
+325,37.0,female,Hungary,non-anginal,130.0,211.0,False,normal,142.0,No,0.0,flat,0.0,Normal,0
+261,44.0,Female,Cleveland,NON-ANGINAL,118.0,242.0,0,normal,149.0,False,0.3,flat,1.0,normal,0
+768,51.0,1,VA Long Beach,asymptomatic,128.0,0.0,FALSE,normal,107.0,No,0.0,downsloping,1.0,normal,0
+410,49.0,male,Hungary,Non-Anginal,140.0,187.0,no,normal,172.0,N,0.0,flat,0.0,normal,0
+401,48.0,male,Hungary,atypical angina,100.0,,0,Normal,100.0,No,0.0,,0.0,normal,0
+912,62.0,Male,VA Long Beach,ASYMPTOMATIC,160.0,254.0,TRUE,st-t abnormality,108.0,Y,3.0,flat,1.0,reversable defect,4
+55,60.0,M,Cleveland,asymptomatic,130.0,253.0,0,normal,144.0,TRUE,1.4,upsloping,1.0,REVERSABLE DEFECT,1
+898,64.0,1,Va Long Beach,ASYMPTOMATIC,130.0,258.0,yes,lv hypertrophy,130.0,0,0.0,upsloping,0.0,fixed defect,2
+151,52.0,male,Cleveland,typical angina,152.0,298.0,Yes,NORMAL,178.0,No,1.2,flat,0.0,REVERSABLE DEFECT,0
+625,50.0,1,Switzerland,asymptomatic,120.0,0.0,No,st-t abnormality,156.0,TRUE,0.0,UPSLOPING,0.0,fixed defect,3
+645,53.0,1,SWITZERLAND,asymptomatic,80.0,0.0,,NORMAL,141.0,Y,2.0,downsloping,1.0,reversable defect,0
+785,58.0,M,VA Long Beach,ATYPICAL ANGINA,126.0,0.0,Yes,normal,110.0,1,2.0,flat,0.0,Normal,2
+107,59.0,M,Cleveland,asymptomatic,140.0,177.0,No,Normal,162.0,True,0.0,UPSLOPING,1.0,REVERSABLE DEFECT,2
+652,55.0,M,Switzerland,asymptomatic,140.0,0.0,0,normal,83.0,FALSE,0.0,flat,0.0, reversable defect ,2
+25,60.0,Male,Cleveland,asymptomatic,130.0,206.0,No,Lv Hypertrophy,132.0,Y,2.4,flat,2.0,Reversable Defect,4
+534,45.0,M,HUNGARY,Asymptomatic,130.0,219.0,0,st-t abnormality,130.0,TRUE,1.0,flat,,,1
+738,46.0,1, VA Long Beach ,asymptomatic,110.0,236.0,No,normal,125.0,Y,2.0,flat,0.0,normal,1
+83,39.0,Male,Cleveland,non-anginal,140.0,321.0,no,lv hypertrophy,182.0,N,0.0,Upsloping,0.0,normal,0
+896,58.0,1,VA Long Beach,asymptomatic,100.0,213.0,No,st-t abnormality,110.0,0,0.0,FLAT,2.0,Normal,0
+782,61.0,M,Va Long Beach,asymptomatic,110.0,0.0,, normal ,108.0,True,2.0,DOWNSLOPING,1.0,REVERSABLE DEFECT,2
+614,43.0,male,Switzerland,Asymptomatic,140.0,0.0,0,st-t abnormality,140.0,TRUE,0.5,Upsloping,2.0, reversable defect ,2
+380,45.0,M,Hungary,Asymptomatic,120.0,225.0,FALSE,normal,140.0,0,0.0,flat,1.0,normal,0
+77,60.0,1,Cleveland,ASYMPTOMATIC,125.0,258.0,FALSE,lv hypertrophy,141.0,TRUE,2.8,flat,1.0,reversable defect,1
+389,47.0,F,Hungary,ATYPICAL ANGINA,140.0,257.0,FALSE,Normal,135.0,FALSE,1.0,upsloping,1.0, reversable defect ,0
+407,49.0,Female,Hungary,atypical angina,124.0,201.0,No,normal,164.0,FALSE,0.0,upsloping,0.0,reversable defect,0
+292,55.0,0,Cleveland,atypical angina,132.0,342.0,FALSE,Normal,166.0,FALSE,1.2,UPSLOPING,0.0,normal,0
+111,61.0,F,Cleveland,asymptomatic,145.0,307.0,False,lv hypertrophy,146.0,Yes,1.0,flat,0.0,REVERSABLE DEFECT,1
+718,72.0,1,Switzerland,non-anginal,160.0,0.0,no,lv hypertrophy,114.0,No,1.6,flat,2.0,NORMAL,0
+247,58.0,M,Cleveland,asymptomatic,100.0,234.0,no,normal,156.0,0,0.1,upsloping,1.0,reversable defect,2
+146,47.0,M,CLEVELAND,non-anginal,108.0,243.0,No,normal,152.0,FALSE,0.0,upsloping,0.0,normal,1
+129,44.0,1,Cleveland,atypical angina,120.0,220.0,False,normal,170.0,No,0.0,Upsloping,0.0,NORMAL,0
+772,63.0,F,Va Long Beach,Atypical Angina,,0.0,FALSE,normal,182.0,,0.0,Flat,0.0,reversable defect,0
+623,50.0,Female,Switzerland,asymptomatic,160.0,0.0,FALSE,normal,110.0,False,0.0,upsloping,,normal,1
+885,51.0,1,VA Long Beach,ASYMPTOMATIC,112.0,,Yes,lv hypertrophy,159.0,,,flat,0.0,Reversable Defect,1
+860,58.0,M,VA Long Beach,non-anginal,150.0,219.0,FALSE,st-t abnormality,118.0,Yes,0.0,,0.0,normal,2
+487,60.0,M,Hungary,Non-Anginal,120.0,246.0,0,LV HYPERTROPHY,135.0,0,0.0,downsloping,,normal,0
+823,48.0,M,VA Long Beach,non-anginal,102.0,0.0,No,st-t abnormality,110.0,Yes,1.0,downsloping,0.0,normal,1
+91,66.0,M,Cleveland,ASYMPTOMATIC,120.0,302.0,FALSE,Lv Hypertrophy,151.0,No,0.4,flat,0.0,NORMAL,0
+206,45.0,M,Cleveland,asymptomatic,142.0,309.0,no,lv hypertrophy,147.0,True,0.0,flat,3.0,reversable defect,3
+889,64.0,Male,Va Long Beach, asymptomatic ,,244.0,True,st-t abnormality,,,,UPSLOPING,1.0,normal,2
+171,70.0,male,Cleveland,non-anginal,160.0,269.0,FALSE,normal,112.0,Yes,2.9,flat,1.0,reversable defect,3
+833,49.0,M,VA Long Beach,Non-Anginal,,142.0,no,NORMAL,142.0,,1.5,upsloping,0.0,,3
+57,50.0,M,Cleveland,non-anginal,140.0,233.0,FALSE,normal,163.0,0,0.6,flat,1.0,Reversable Defect,1
+405,49.0,F,Hungary, atypical angina ,110.0,,FALSE,normal,160.0,0,0.0,downsloping,0.0,normal,0
+242,41.0,Female,Cleveland, atypical angina ,126.0,306.0,No, normal ,163.0,No,0.0,upsloping,0.0,normal,0
+600,35.0,male,Switzerland,asymptomatic,,0.0,No,normal,130.0,TRUE,,flat,1.0,reversable defect,3
+347,40.0,Male,Hungary,non-anginal,130.0,281.0,False, normal ,167.0,N,0.0,,,normal,0
+98,60.0,Female,Cleveland,asymptomatic,150.0,258.0,No,lv hypertrophy,157.0,False,2.6,flat,2.0,reversable defect,3
+117,58.0,M,Cleveland,non-anginal,140.0,211.0,1,lv hypertrophy,165.0,0,0.0,UPSLOPING,0.0, normal ,0
+202,64.0,Female,Cleveland,asymptomatic,180.0,325.0,No,normal,154.0,1,0.0,upsloping,0.0,normal,0
+807,69.0,male,VA Long Beach,Asymptomatic,140.0,208.0,FALSE,st-t abnormality,140.0,TRUE,2.0,upsloping,1.0,normal,3
+480,58.0,Male,Hungary,non-anginal,140.0,179.0,False,Normal,160.0,False,0.0,upsloping,0.0,reversable defect,0
+324,37.0,F,Hungary,atypical angina,120.0,260.0,FALSE,normal,130.0,False,0.0,flat,0.0,normal,0
+194,62.0,Female,Cleveland,asymptomatic,138.0,294.0,TRUE,normal,106.0,False,1.9, flat ,3.0,normal,2
+444,54.0,Female,Hungary,atypical angina,120.0,221.0,0,Normal,138.0,N,1.0,UPSLOPING,1.0,normal,0
+736,62.0,M,VA Long Beach,ASYMPTOMATIC,120.0,220.0,no,st-t abnormality,86.0,FALSE,0.0,upsloping,2.0,reversable defect,0
+455,54.0,Male,Hungary,atypical angina,160.0,195.0,FALSE, st-t abnormality ,130.0,No,1.0,Upsloping,2.0,,0
+529,32.0,1,Hungary,ASYMPTOMATIC,118.0,529.0,no,normal,130.0,0,0.0,flat,,normal,1
+728,60.0,M,VA Long Beach,non-anginal,180.0,0.0,FALSE, st-t abnormality ,140.0,TRUE,1.5,flat,0.0,Reversable Defect,0
+551,56.0,1,Hungary,asymptomatic,150.0,213.0,yes,Normal,125.0,Y,1.0,flat,0.0,reversable defect,1
+766,63.0,M,VA Long Beach,asymptomatic,136.0,0.0,No,normal,84.0,Y,0.0,FLAT,,reversable defect,2
+918,55.0,1,VA LONG BEACH,asymptomatic,122.0,223.0,TRUE,St-T Abnormality,100.0,FALSE,0.0,UPSLOPING,,Fixed Defect,2
+902,55.0,M, VA Long Beach ,,,,0,st-t abnormality,170.0,,,upsloping,2.0,REVERSABLE DEFECT,0
+297,59.0,M,Cleveland,asymptomatic,164.0,176.0,1,lv hypertrophy,90.0,False,1.0,flat,2.0, fixed defect ,3
+813,67.0,1,VA Long Beach,asymptomatic,120.0,0.0,TRUE,normal,150.0,No,1.5,downsloping,2.0,normal,3
+602,38.0,Female,Switzerland,asymptomatic,105.0,0.0,,normal,166.0,No,2.8,UPSLOPING,0.0,reversable defect,2
+797,49.0,M,VA LONG BEACH,TYPICAL ANGINA,130.0,0.0,FALSE,st-t abnormality,145.0,0,3.0,flat,0.0,normal,2
+396,48.0,F, Hungary ,atypical angina,120.0,284.0,0,Normal,120.0,No,0.0,,0.0,normal,0
+427,52.0,female,Hungary,atypical angina,120.0,210.0,FALSE,normal,148.0,0,0.0,upsloping,1.0,,0
+790,63.0,Male,VA Long Beach,Atypical Angina,145.0,217.0,yes,st-t abnormality,,,, downsloping ,0.0,normal,1
+560,47.0,Female,Hungary,non-anginal,135.0,248.0,Yes,normal,170.0,FALSE,0.0,,3.0,Reversable Defect,1
+526,60.0,M,Hungary,asymptomatic,100.0,248.0,no,normal,125.0,FALSE,1.0,FLAT,1.0,normal,1
+879,69.0,M,Va Long Beach,asymptomatic,,210.0,yes, st-t abnormality ,,,0.0,upsloping,0.0,normal,2
+15,52.0,M, Cleveland ,non-anginal,172.0,199.0,TRUE,NORMAL,162.0,No,0.5,upsloping,0.0,reversable defect,0
+253,64.0,1,Cleveland,asymptomatic,128.0,263.0,0,NORMAL,105.0,Yes,0.2,flat,1.0,reversable defect,0
+239,49.0,Female,Cleveland,atypical angina,134.0,271.0,No,normal,162.0,False,0.0,FLAT,0.0,Normal,0
+121,48.0,M,Cleveland,asymptomatic,130.0,256.0,1, lv hypertrophy ,150.0,Y,0.0,upsloping,2.0,reversable defect,3
+286,58.0,Male,Cleveland, asymptomatic ,114.0,318.0,FALSE,st-t abnormality,140.0,0,4.4,downsloping,3.0,fixed defect,4
+555,41.0,M,HUNGARY,asymptomatic,130.0,172.0,No,st-t abnormality,130.0,0,2.0,FLAT,,,1
+197,69.0,1,CLEVELAND,typical angina,160.0,234.0,yes,LV HYPERTROPHY,131.0,N,0.1, flat ,1.0,normal,0
+346,40.0,Male,Hungary,non-anginal,130.0,215.0,FALSE,normal,138.0,No,0.0,downsloping,0.0,normal,0
+546,54.0,1,Hungary,asymptomatic,130.0,242.0,No,normal,91.0,1,1.0,flat,3.0,fixed defect,1
+251,57.0,male,Cleveland,asymptomatic,110.0,201.0,no,normal,126.0,TRUE,1.5,flat,0.0,fixed defect,0
+646,54.0,Male,Switzerland, asymptomatic ,120.0,0.0,No,Normal,155.0,No,0.0,flat,2.0,Reversable Defect,2
+750,55.0,1,VA Long Beach,non-anginal,,228.0,FALSE,st-t abnormality,92.0,,,upsloping,3.0,Reversable Defect,3
+413,50.0,0,Hungary,atypical angina,110.0,202.0,no,normal,145.0,0,0.0,upsloping,0.0,reversable defect,0
+486,59.0,male,Hungary,asymptomatic,140.0,,False,normal,140.0,0,0.0,FLAT,0.0,,0
+431,52.0,male,Hungary, atypical angina ,120.0,284.0,no,normal,118.0,FALSE,0.0,,0.0,reversable defect,0
+717,70.0,M, Switzerland ,asymptomatic,140.0,0.0,TRUE,normal,157.0,Y,2.0,FLAT,1.0,reversable defect,3
+693,62.0,Male,Switzerland,non-anginal,160.0,0.0,No,normal,72.0,Yes,0.0,Flat,0.0,normal,3
+291,67.0,1,Cleveland,non-anginal,152.0,212.0,no,Lv Hypertrophy,150.0,N,0.8,flat,0.0,reversable defect,1
+17,48.0,Male,Cleveland,atypical angina,110.0,229.0,No,normal,168.0,0,1.0,downsloping,0.0,reversable defect,1
+159,60.0,1,CLEVELAND,asymptomatic,140.0,293.0,No,LV HYPERTROPHY,170.0,No,1.2,flat,2.0,reversable defect,2
+244,61.0,Male,Cleveland,typical angina,134.0,234.0,No, normal ,145.0,False,2.6,flat,2.0,normal,2
+67,60.0,M,Cleveland,Non-Anginal,140.0,185.0,no,Lv Hypertrophy,155.0,FALSE,3.0,flat,0.0,normal,1
+839,59.0,M,VA Long Beach,asymptomatic,125.0,222.0,False,normal,135.0,True,2.5,downsloping,2.0, normal ,3
+360,42.0,M,Hungary,non-anginal,120.0,228.0,FALSE,normal,152.0,Y,1.5,Flat,0.0,Reversable Defect,0
+865,54.0,,VA Long Beach,non-anginal,125.0,203.0,No,ST-T ABNORMALITY,,,,upsloping,1.0,reversable defect,0
+632,51.0,Male,SWITZERLAND, asymptomatic ,140.0,0.0,FALSE,normal,60.0,No,0.0,flat,3.0,normal,2
+505,46.0,M,Hungary,asymptomatic,110.0,202.0,FALSE, normal ,150.0,Y,0.0,flat,2.0,,1
+473,56.0,Male,Hungary,non-anginal,130.0,276.0,no,normal,128.0,Yes,1.0,upsloping,,fixed defect,0
+875,56.0,Male,Va Long Beach,Asymptomatic,128.0,223.0,FALSE,st-t abnormality,119.0,1,2.0,DOWNSLOPING,,NORMAL,2
+578,58.0,Male,Hungary,atypical angina,136.0,164.0,No,st-t abnormality,99.0,1,2.0,flat,,Reversable Defect,1
+522,55.0,M,Hungary, asymptomatic ,140.0,201.0,no,normal,130.0,Yes,3.0,flat,,normal,1
+795,72.0,,VA Long Beach,Non-Anginal,120.0,214.0,FALSE,normal,102.0,True,1.0,FLAT,0.0,,3
+531,39.0,Male,Hungary,asymptomatic,110.0,280.0,0,NORMAL,150.0,False,0.0,,1.0,fixed defect,1
+409,49.0,1,Hungary,atypical angina,100.0,253.0,0,NORMAL,174.0,N,0.0,FLAT,0.0,normal,0
+666,57.0,1,Switzerland,asymptomatic,95.0,0.0,1,normal,182.0,N,0.7,downsloping,0.0, reversable defect ,1
+793,65.0,male,VA Long Beach,typical angina,,252.0,FALSE,normal,,,0.0,,,reversable defect,0
+433,52.0,M,Hungary, atypical angina ,160.0,196.0,False,Normal,165.0,False,0.0,,1.0,NORMAL,0
+432,52.0,1,Hungary,atypical angina,140.0,100.0,no,normal,138.0,Yes,0.0,UPSLOPING,3.0,,0
+485,59.0,Male,Hungary,Non-Anginal,180.0,213.0,0,normal,100.0,0,0.0,upsloping,0.0,normal,0
+152,42.0,F,Cleveland,ASYMPTOMATIC,102.0,265.0,no,LV HYPERTROPHY,122.0,False,0.6,flat,0.0,normal,0
+328,37.0,1,Hungary,non-anginal,130.0,194.0,0, normal ,150.0,False,0.0,flat,0.0,normal,0
+257,67.0,F,Cleveland,asymptomatic,106.0,223.0,no,normal,142.0,N,0.3,upsloping,2.0,normal,0
+312,33.0,M,Hungary,non-anginal,120.0,298.0,No,normal,185.0,N,0.0,,3.0,Fixed Defect,0
+727,65.0,Male,VA Long Beach,asymptomatic,150.0,236.0,yes,st-t abnormality,105.0,Y,0.0,,1.0,Reversable Defect,3
+305,29.0,Male,Hungary,atypical angina,120.0,243.0,No,normal,160.0,N,0.0,upsloping,0.0,NORMAL,0
+414,50.0,F,Hungary,asymptomatic,120.0,328.0,FALSE,normal,110.0,TRUE,1.0,FLAT,2.0,NORMAL,0
+134,51.0,,Cleveland,asymptomatic,140.0,261.0,No,lv hypertrophy,186.0,Y,0.0,upsloping,0.0,normal,0
+32,60.0,1,Cleveland,asymptomatic,117.0,230.0,Yes,normal,160.0,1,1.4,upsloping,2.0,reversable defect,2
+459,54.0,male,Hungary,asymptomatic,150.0,365.0,FALSE,st-t abnormality,134.0,False,1.0,upsloping,0.0,,0
+162,77.0,Male,CLEVELAND,ASYMPTOMATIC,125.0,304.0,False,lv hypertrophy,162.0,Yes,0.0,Upsloping,3.0,NORMAL,4
+340,39.0,male,HUNGARY,Non-Anginal,120.0,339.0,False,normal,170.0,No,0.0,flat,0.0,normal,0
+287,58.0,Female,Cleveland,Asymptomatic,170.0,225.0,Yes,lv hypertrophy,146.0,TRUE,2.8,flat,2.0,Fixed Defect,2
+249,52.0,M,Cleveland,asymptomatic,125.0,212.0,FALSE,normal,168.0,False,1.0,upsloping,2.0,reversable defect,3
+854,68.0,1,VA Long Beach,typical angina,130.0,181.0,1,st-t abnormality,130.0,,,flat,3.0,normal,0
+580,59.0,M,Hungary,asymptomatic,140.0,264.0,Yes,lv hypertrophy,119.0,1,0.0,upsloping,2.0,normal,1
+757,60.0,Male,VA Long Beach,ASYMPTOMATIC,,281.0,False,st-t abnormality,130.0,,,,,normal,2
+851,48.0,1,VA Long Beach,NON-ANGINAL,132.0,220.0,Yes,st-t abnormality,162.0,N,0.0,flat,0.0,fixed defect,1
+2,67.0,1,Cleveland,asymptomatic,160.0,286.0,0,lv hypertrophy,108.0,Yes,1.5,flat,3.0, normal ,2
+208,50.0,Male,Cleveland,asymptomatic,144.0,200.0,No,lv hypertrophy,126.0,True,0.9,Flat,0.0,reversable defect,3
+630,51.0,M,Switzerland,asymptomatic,130.0,0.0,,normal,170.0,0,-0.7,upsloping,0.0,,2
+847,54.0,Female,VA Long Beach,ASYMPTOMATIC,138.0,274.0,False,normal,105.0,True,1.5, flat ,2.0,NORMAL,1
+820,63.0,M, VA Long Beach ,non-anginal,130.0,0.0,Yes,st-t abnormality,160.0,FALSE,3.0,flat,2.0,normal,0
+265,61.0,Male,Cleveland,Asymptomatic,138.0,166.0,no, lv hypertrophy ,125.0,TRUE,3.6,flat,1.0,normal,4
+275,59.0,Male,Cleveland,typical angina,134.0,204.0,False,Normal,162.0,N,0.8,upsloping,2.0,normal,1
+71,65.0,F, Cleveland ,non-anginal,155.0,269.0,No,normal,148.0,No,0.8,Upsloping,0.0,normal,0
+641,53.0,M,Switzerland,Non-Anginal,160.0,0.0,,lv hypertrophy,122.0,Y,0.0,,0.0,reversable defect,1
+445,54.0,0,Hungary,atypical angina,120.0,230.0,TRUE, normal ,140.0,0,0.0,flat,1.0,Reversable Defect,0
+767,59.0,M,VA Long Beach,asymptomatic,122.0,233.0,False,normal,117.0,Y,1.3,downsloping,0.0,Reversable Defect,1
+99,52.0,Male,Cleveland,atypical angina,134.0,201.0,No,normal,158.0,0,0.8,UPSLOPING,1.0,NORMAL,0
+786,69.0,Male,Va Long Beach,Non-Anginal,140.0,0.0,no,st-t abnormality,118.0,N,2.5,downsloping,3.0,Normal,2
+22,58.0,female,Cleveland,typical angina,150.0,283.0,True,lv hypertrophy,162.0,No,1.0,upsloping,0.0,normal,0
+706,65.0,Male,SWITZERLAND,asymptomatic,145.0,0.0,0,st-t abnormality,67.0,False,1.3,flat,2.0,fixed defect,3
+415,50.0,1,Hungary,ATYPICAL ANGINA,120.0,168.0,No,normal,160.0,No,0.0,upsloping,0.0,,0
+518,51.0,F,Hungary,asymptomatic,160.0,303.0,0,normal,150.0,Yes,1.0,flat,0.0, reversable defect ,1
+150,60.0,Female, Cleveland ,NON-ANGINAL,102.0,318.0,No,NORMAL,160.0,0,0.0,upsloping,1.0,normal,0
+648,54.0,1,Switzerland,asymptomatic,180.0,0.0,,normal,150.0,N,1.5,flat,0.0,reversable defect,1
+355,41.0,M,HUNGARY,asymptomatic,112.0,250.0,no,normal,142.0,No,0.0,UPSLOPING,3.0,normal,0
+864,64.0,M,Va Long Beach,asymptomatic,134.0,273.0,FALSE,normal,102.0,TRUE,4.0,downsloping,0.0,reversable defect,4
+53,44.0,M,Cleveland,asymptomatic,112.0,290.0,False, lv hypertrophy ,153.0,FALSE,0.0,upsloping,1.0,normal,2
+199,50.0,F, Cleveland ,atypical angina,120.0,244.0,0,normal,162.0,No,1.1,upsloping,0.0,NORMAL,0
+123,,M,CLEVELAND,non-anginal,100.0,222.0,No,normal,143.0,Y,1.2,Flat,0.0,normal,0
+204,64.0,F,CLEVELAND,non-anginal,140.0,313.0,0,normal,133.0,0,0.2,upsloping,0.0,reversable defect,0
+68,54.0,1,Cleveland,non-anginal,150.0,232.0,0,lv hypertrophy,165.0,No,1.6,upsloping,0.0,reversable defect,0
+224,53.0,Male,Cleveland,Asymptomatic,123.0,282.0,FALSE,normal,95.0,Y,2.0,flat,2.0,Reversable Defect,3
+128,54.0,M,Cleveland,asymptomatic,110.0,239.0,no, normal ,126.0,True,2.8,flat,1.0,REVERSABLE DEFECT,3
+656,56.0,Male,Switzerland,asymptomatic,115.0,0.0,,st-t abnormality,82.0,0,-1.0,upsloping,1.0, reversable defect ,1
+140,51.0,M,Cleveland,Non-Anginal,125.0,245.0,Yes,lv hypertrophy,166.0,No,2.4,Flat,0.0,Normal,0
+418,50.0,1,Hungary,ASYMPTOMATIC,140.0,129.0,False,normal,135.0,No,0.0,flat,,fixed defect,0
+219,64.0,F,Cleveland,Asymptomatic,130.0,303.0,FALSE,normal,122.0,0,2.0,flat,2.0,normal,0
+547,54.0,M,HUNGARY,asymptomatic,130.0,603.0,1,Normal,125.0,Yes,1.0,flat,0.0,,1
+158,58.0,M,Cleveland,asymptomatic,125.0,300.0,FALSE,lv hypertrophy,171.0,FALSE,0.0,upsloping,2.0,reversable defect,1
+95,63.0,Female,Cleveland,NON-ANGINAL,135.0,252.0,FALSE,lv hypertrophy,172.0,N,0.0,upsloping,0.0,Normal,0
+256,42.0,F, Cleveland ,Non-Anginal,120.0,209.0,no,normal,173.0,No,0.0,flat,0.0,normal,0
+897,61.0,M,VA Long Beach,asymptomatic,190.0,287.0,1,lv hypertrophy,150.0,True,2.0,Downsloping,0.0,NORMAL,4
+644,53.0,M,SWITZERLAND,asymptomatic,130.0,0.0,No,LV HYPERTROPHY,135.0,Yes,1.0,Flat,2.0,REVERSABLE DEFECT,2
+739,63.0,1,VA Long Beach,asymptomatic,126.0,0.0,FALSE,st-t abnormality,120.0,0,1.5,Downsloping,,,0
+40,61.0,M,CLEVELAND,non-anginal,150.0,243.0,Yes,Normal,137.0,True,1.0,flat,0.0,NORMAL,0
+131,54.0,M,Cleveland,Non-Anginal,120.0,258.0,0,lv hypertrophy,147.0,N,0.4,flat,0.0,reversable defect,0
+915,46.0,Male,VA Long Beach,asymptomatic,134.0,310.0,No,normal,126.0,False,0.0,downsloping,,normal,2
+190,69.0,Male,CLEVELAND,non-anginal,140.0,254.0,FALSE,lv hypertrophy,146.0,False,2.0,Flat,3.0,REVERSABLE DEFECT,2
+872,71.0,Male,VA Long Beach,asymptomatic,130.0,221.0,no,st-t abnormality,115.0,Yes,0.0,upsloping,0.0,normal,3
+590,50.0,Male,Hungary,ASYMPTOMATIC,140.0,231.0,No,ST-T ABNORMALITY,140.0,Yes,5.0,Flat,0.0,,1
+403,48.0,Male,Hungary,atypical angina,140.0,238.0,FALSE,normal,118.0,False,0.0,upsloping,0.0,,0
+761,61.0,1,VA LONG BEACH,non-anginal,120.0,0.0,no,normal,80.0,TRUE,0.0,flat,1.0,normal,3
+39,55.0,Male,Cleveland,asymptomatic,132.0,353.0,0,NORMAL,132.0,Yes,1.2,flat,1.0,reversable defect,3
+243,49.0,F,Cleveland,asymptomatic,130.0,269.0,no,Normal,163.0,0,0.0,upsloping,0.0, normal ,0
+354,41.0,Male,Hungary,Atypical Angina,125.0,269.0,No,normal,144.0,N,0.0,,,,0
+621,47.0,Male,Switzerland,asymptomatic,160.0,0.0,No,normal,124.0,Y,0.0,FLAT,0.0,reversable defect,1
+651,55.0,M,Switzerland,asymptomatic,120.0,0.0,False,st-t abnormality,92.0,No,0.3,upsloping,2.0,reversable defect,4
+535,46.0,1,Hungary,ASYMPTOMATIC,120.0,231.0,0,normal,115.0,Y,0.0, flat ,,reversable defect,1
+504,43.0,M,Hungary,,150.0,247.0,no,Normal,130.0,Y,2.0,flat,2.0,,1
+160,68.0,male,Cleveland, non-anginal ,118.0,277.0,FALSE,NORMAL,151.0,N,1.0, upsloping ,1.0,reversable defect,0
+395,48.0,Female,Hungary,atypical angina,120.0,,TRUE,st-t abnormality,148.0,FALSE,0.0,Flat,,REVERSABLE DEFECT,0
+538,48.0,M,Hungary,asymptomatic,160.0,193.0,No,normal,102.0,1,3.0,flat,0.0,Reversable Defect,1
+696,62.0,Male,SWITZERLAND,asymptomatic,150.0,0.0,no,st-t abnormality,78.0,No,2.0, flat ,0.0,reversable defect,3
+241,41.0,Male,Cleveland, atypical angina ,110.0,235.0,False,Normal,153.0,No,0.0,UPSLOPING,0.0,normal,0
+14,44.0,M,Cleveland,atypical angina,120.0,263.0,No,normal,173.0,0,0.0,upsloping,0.0,reversable defect,0
+658,56.0,Male,Switzerland, asymptomatic ,120.0,0.0,FALSE,st-t abnormality,148.0,False,0.0,flat,0.0,,2
+476,57.0,0,Hungary,asymptomatic,180.0,347.0,no,st-t abnormality,126.0,Yes,0.8,flat,0.0,fixed defect,0
+827,50.0,Male,VA Long Beach,asymptomatic,144.0,349.0,no,lv hypertrophy,120.0,Yes,1.0, upsloping ,,reversable defect,1
+914,62.0,M,VA LONG BEACH, asymptomatic ,158.0,170.0,False,st-t abnormality,138.0,Yes,0.0, flat ,0.0,fixed defect,1
+315,34.0,M,HUNGARY,atypical angina,98.0,220.0,No,normal,150.0,False,0.0,flat,,normal,0
+362,42.0,male,Hungary,asymptomatic,140.0,358.0,False,Normal,170.0,False,0.0,flat,0.0,NORMAL,0
+591,50.0,Male,Hungary,asymptomatic,140.0,341.0,False,st-t abnormality,125.0,TRUE,2.5,flat,0.0,reversable defect,1
+321,36.0,male,Hungary,non-anginal,112.0,340.0,no,normal,184.0,N,1.0,flat,0.0, normal ,0
+836,64.0,Male, VA Long Beach ,asymptomatic,110.0,306.0,Yes,ST-T ABNORMALITY,,,,upsloping,2.0,REVERSABLE DEFECT,3
+920,62.0,M,VA Long Beach,Atypical Angina,120.0,254.0,0,lv hypertrophy,93.0,Yes,0.0,Upsloping,3.0, reversable defect ,1
+673,59.0,Male,Switzerland,Asymptomatic,125.0,0.0,,normal,119.0,Y,0.9,upsloping,0.0, normal ,1
+565,52.0,M,Hungary, asymptomatic ,112.0,342.0,False,st-t abnormality,96.0,1,1.0,flat,3.0,reversable defect,1
+356,42.0,Female,Hungary,NON-ANGINAL,115.0,211.0,FALSE,st-t abnormality,137.0,No,0.0,Flat,0.0,normal,0
+35,44.0,Male,Cleveland,non-anginal,130.0,233.0,0,normal,179.0,TRUE,0.4,upsloping,0.0,Normal,0
+335,39.0,1,HUNGARY,atypical angina,120.0,,FALSE,st-t abnormality,146.0,0,2.0,upsloping,2.0,reversable defect,0
+689,61.0,M,Switzerland,asymptomatic,160.0,0.0,yes,st-t abnormality,145.0,False,1.0,flat,1.0,Reversable Defect,2
+377,45.0,Female,Hungary,asymptomatic,132.0,297.0,0,normal,144.0,FALSE,0.0,,1.0,reversable defect,0
+185,60.0,female,Cleveland,asymptomatic,158.0,305.0,no,lv hypertrophy,161.0,N,0.0,upsloping,0.0,normal,1
+424,51.0,1,Hungary,atypical angina,125.0,188.0,0, normal ,145.0,No,0.0,upsloping,0.0,normal,0
+326,37.0,F,Hungary,asymptomatic,130.0,173.0,False,ST-T ABNORMALITY,184.0,No,0.0,,0.0,Reversable Defect,0
+188,66.0,M, Cleveland ,atypical angina,160.0,246.0,No,normal,120.0,True,0.0,flat,3.0,fixed defect,2
+285,61.0,M,CLEVELAND,asymptomatic,148.0,203.0,no,normal,161.0,0,0.0,UPSLOPING,1.0, reversable defect ,2
+392,47.0,M,Hungary,atypical angina,160.0,263.0,No,normal,174.0,FALSE,0.0, upsloping ,0.0,normal,0
+884,69.0,M,VA Long Beach,asymptomatic,,289.0,TRUE,st-t abnormality,,,,flat,,reversable defect,3
+166,57.0,M,Cleveland,asymptomatic,132.0,207.0,No,NORMAL,168.0,TRUE,0.0,upsloping,0.0,Reversable Defect,0
+348,40.0,M,Hungary,NON-ANGINAL,140.0,249.0,no,Normal,188.0,0,0.0,,1.0,normal,0
+299,45.0,1,Cleveland,TYPICAL ANGINA,110.0,264.0,FALSE,normal,132.0,No,1.2,flat,0.0,reversable defect,1
+536,46.0,male,HUNGARY,asymptomatic,130.0,222.0,FALSE,normal,112.0,N,0.0,Flat,0.0,reversable defect,1
+230,66.0,Male,Cleveland,asymptomatic,112.0,212.0,FALSE,lv hypertrophy,132.0,Y,0.1,Upsloping,1.0,normal,2
+695,62.0,M,Switzerland,Asymptomatic,115.0,0.0,,normal,72.0,True,-0.5,Flat,1.0,normal,1
+42,40.0,M,Cleveland,Typical Angina,140.0,199.0,No,normal,178.0,Yes,1.4,upsloping,0.0,reversable defect,0
+749,56.0,M,VA Long Beach,asymptomatic,120.0,100.0,FALSE, normal ,120.0,Yes,1.5,flat,0.0,REVERSABLE DEFECT,1
+853,66.0,1,VA Long Beach,asymptomatic,112.0,261.0,0,Normal,140.0,No,1.5,Upsloping,2.0,NORMAL,1
+588,49.0,1,HUNGARY,asymptomatic,128.0,212.0,FALSE,normal,96.0,TRUE,0.0,upsloping,2.0,,1
+544,53.0,1,Hungary,Asymptomatic,120.0,246.0,No,normal,116.0,True,0.0,flat,2.0,reversable defect,1
+447,,F,Hungary,atypical angina,130.0,253.0,No,st-t abnormality,155.0,False,0.0,flat,0.0,Normal,0
+448,54.0,F, Hungary ,atypical angina,140.0,309.0,no,St-T Abnormality,140.0,No,0.0,,1.0,Normal,0
+350,41.0,0,Hungary, atypical angina ,125.0,184.0,No,Normal,180.0,0,0.0,Downsloping,0.0,normal,0
+46,58.0,male,Cleveland,non-anginal,112.0,230.0,no,lv hypertrophy,165.0,FALSE,2.5,flat,1.0,reversable defect,4
+890,57.0,M,VA Long Beach,ATYPICAL ANGINA,180.0,285.0,TRUE,st-t abnormality,120.0,False,0.8,flat,,normal,1
+109,61.0,M,Cleveland, asymptomatic ,120.0,260.0,0, normal ,140.0,1,3.6,flat,1.0,REVERSABLE DEFECT,2
+618,47.0,1,Switzerland,non-anginal,110.0,0.0,No,normal,120.0,Yes,0.0,,0.0,normal,1
+662,57.0,Male,Switzerland,asymptomatic,110.0,0.0,,ST-T ABNORMALITY,131.0,1,1.4,upsloping,1.0,reversable defect,3
+30,40.0,M,CLEVELAND,asymptomatic,110.0,167.0,No,Lv Hypertrophy,114.0,True,2.0,FLAT,0.0,Reversable Defect,3
+182,56.0,F,Cleveland,asymptomatic,134.0,409.0,no,LV HYPERTROPHY,150.0,Yes,1.9,FLAT,2.0,reversable defect,2
+622,48.0,M,Switzerland,asymptomatic,115.0,0.0,,normal,128.0,No,0.0,flat,2.0,fixed defect,2
+420,51.0,F,Hungary,Atypical Angina,160.0,194.0,No,normal,170.0,No,0.0, flat ,0.0,normal,0
+635,52.0,1,Switzerland,asymptomatic,135.0,0.0,,normal,128.0,Yes,2.0,flat,1.0, reversable defect ,2
+894,74.0,Male,VA Long Beach,Non-Anginal,140.0,237.0,True,normal,94.0,No,0.0,flat,0.0,normal,1
+105,49.0,1,Cleveland,non-anginal,120.0,188.0,False,Normal,139.0,0,2.0,flat,3.0,reversable defect,3
+61,51.0,0,Cleveland,asymptomatic,130.0,305.0,no,normal,142.0,1,1.2,flat,0.0,reversable defect,2
+659,56.0,Male,Switzerland,Asymptomatic,125.0,0.0,yes,normal,103.0,1,1.0,flat,2.0,reversable defect,3
+84,68.0,1,Cleveland,non-anginal,180.0,274.0,TRUE, lv hypertrophy ,150.0,Y,1.6,flat,0.0,reversable defect,3
+491,62.0,1,Hungary,atypical angina,140.0,271.0,FALSE,normal,152.0,FALSE,1.0, upsloping ,0.0,REVERSABLE DEFECT,0
+316,35.0,F,Hungary,typical angina,120.0,160.0,no,st-t abnormality,185.0,FALSE,0.0,,0.0,Reversable Defect,0
+451,54.0,M,Hungary,typical angina,120.0,171.0,no,normal,137.0,0,2.0,UPSLOPING,,REVERSABLE DEFECT,0
+382,46.0,Female,Hungary,asymptomatic,130.0,238.0,False,normal,90.0,No,0.0,Upsloping,0.0,reversable defect,0
+423,51.0,F,HUNGARY,non-anginal,150.0,200.0,0,normal,120.0,0,0.5,upsloping,0.0,normal,0
+497,37.0,M,Hungary,asymptomatic,140.0,207.0,no,Normal,130.0,Yes,1.5,flat,0.0,REVERSABLE DEFECT,1
+880,56.0,1,Va Long Beach,asymptomatic,,282.0,TRUE,normal,,N,,Upsloping,0.0,reversable defect,1
+740,60.0,Male,VA Long Beach,asymptomatic,152.0,0.0,No, st-t abnormality ,118.0,1,0.0,flat,0.0, reversable defect ,0
+524,58.0,male,Hungary,non-anginal,130.0,213.0,FALSE,st-t abnormality,140.0,N,0.0,flat,0.0,Fixed Defect,1
+446,54.0,F,Hungary,atypical angina,120.0,273.0,FALSE,normal,150.0,N,1.5,flat,0.0,reversable defect,0
+664,57.0,Male,SWITZERLAND,asymptomatic,140.0,0.0,Yes, normal ,100.0,Yes,0.0,UPSLOPING,3.0,fixed defect,3
+1,63.0,M,Cleveland,typical angina,145.0,233.0,TRUE,lv hypertrophy,150.0,0,2.3,downsloping,0.0,fixed defect,0
+780,59.0,Male,VA Long Beach,asymptomatic,178.0,0.0,Yes,lv hypertrophy,120.0,TRUE,0.0,FLAT,,reversable defect,1
+900,60.0,Male,Va Long Beach,asymptomatic,130.0,186.0,Yes,lv hypertrophy,140.0,1,0.5, flat ,0.0,,1
+627,51.0,Female,Switzerland, asymptomatic ,120.0,0.0,,Normal,127.0,Yes,1.5,upsloping,0.0,NORMAL,2
+458,54.0,1,Hungary,non-anginal,150.0,0.0,0,normal,122.0,No,0.0,flat,0.0,fixed defect,0
+489,61.0,Male,Hungary,asymptomatic,125.0,292.0,no,ST-T ABNORMALITY,115.0,Y,0.0,upsloping,0.0,reversable defect,0
+89,53.0,0,Cleveland,Asymptomatic,138.0,234.0,FALSE, lv hypertrophy ,160.0,0,0.0,upsloping,0.0,normal,0
+484,59.0,Male,Hungary,Non-Anginal,130.0,318.0,No,NORMAL,120.0,1,1.0,flat,0.0,Normal,0
+461,55.0,Female,Hungary,ATYPICAL ANGINA,122.0,320.0,FALSE,normal,155.0,No,0.0,downsloping,2.0,reversable defect,0
+78,51.0,0,Cleveland,non-anginal,140.0,308.0,No,Lv Hypertrophy,142.0,FALSE,1.5,UPSLOPING,1.0, normal ,0
+269,40.0,1,Cleveland,asymptomatic,152.0,223.0,no,normal,181.0,0,0.0,upsloping,0.0,Reversable Defect,1
+124,55.0,Male,Cleveland,asymptomatic,140.0,217.0,no,normal,111.0,1,5.6,downsloping,0.0,reversable defect,3
+298,57.0,F,Cleveland,asymptomatic,140.0,241.0,FALSE,normal,123.0,Yes,0.2,FLAT,0.0,reversable defect,1
+96,52.0,Male,Cleveland, asymptomatic ,128.0,255.0,FALSE,normal,161.0,Yes,0.0,upsloping,1.0,reversable defect,1
+734,63.0,M,VA Long Beach,non-anginal,140.0,0.0,FALSE,lv hypertrophy,88.0,,,flat,0.0,reversable defect,1
+12,56.0,F,Cleveland,atypical angina,140.0,294.0,False,lv hypertrophy,153.0,No,1.3,flat,0.0,normal,0
+115,62.0,female,Cleveland,non-anginal,130.0,263.0,FALSE,NORMAL,97.0,No,1.2,flat,1.0,reversable defect,2
+844,57.0,1,VA Long Beach,asymptomatic,110.0,197.0,False,lv hypertrophy,100.0,N,0.0,DOWNSLOPING,2.0,reversable defect,0
+429,52.0,Female,HUNGARY,non-anginal,125.0,272.0,FALSE,normal,139.0,0,0.0,flat,0.0,reversable defect,0
+258,76.0,F,Cleveland, non-anginal ,140.0,197.0,FALSE,st-t abnormality,116.0,N,1.1,Flat,0.0,normal,0
+732,59.0,male,VA Long Beach,asymptomatic,140.0,0.0,No,st-t abnormality,117.0,TRUE,1.0,flat,0.0,Fixed Defect,1
+765,57.0,M,Va Long Beach,Asymptomatic,155.0,277.0,Yes,st-t abnormality,112.0,,,upsloping,0.0,reversable defect,4
+353,41.0,M,Hungary,atypical angina,120.0,295.0,FALSE,normal,170.0,No,0.0,downsloping,1.0,,0
+903,55.0,M, VA Long Beach , asymptomatic ,120.0,226.0,No,Lv Hypertrophy,127.0,Yes,1.7,downsloping,0.0,REVERSABLE DEFECT,1
+774,56.0,M,Va Long Beach,atypical angina,124.0,224.0,yes,normal,161.0,No,2.0,flat,1.0,reversable defect,0
+691,62.0,female,Switzerland,asymptomatic,120.0,0.0,,st-t abnormality,123.0,TRUE,1.7,Downsloping,0.0,normal,1
+791,55.0,M,VA Long Beach,atypical angina,110.0,214.0,True,st-t abnormality,180.0,False,,UPSLOPING,0.0,normal,0
+532,40.0,F,Hungary,asymptomatic,150.0,392.0,FALSE,normal,130.0,FALSE,2.0,Flat,3.0,fixed defect,1
+868,55.0,1,Va Long Beach,asymptomatic,,204.0,yes,ST-T ABNORMALITY,118.0,,,flat,0.0,reversable defect,1
+170,45.0,F,Cleveland,Atypical Angina,112.0,160.0,No,normal,138.0,FALSE,0.0,flat,0.0,normal,0
+240,42.0,Male,Cleveland,ATYPICAL ANGINA,120.0,295.0,No,Normal,162.0,False,0.0,Upsloping,0.0,normal,0
+278,39.0,female,CLEVELAND,non-anginal,138.0,220.0,FALSE,NORMAL,152.0,N,0.0,flat,0.0,normal,0
+161,46.0,Male,Cleveland,Atypical Angina,101.0,197.0,yes,normal,156.0,FALSE,0.0,upsloping,0.0,reversable defect,0
+74,65.0,1,Cleveland,asymptomatic,110.0,248.0,No,lv hypertrophy,158.0,N,0.6,UPSLOPING,2.0,fixed defect,1
+530,38.0,M,Hungary,ASYMPTOMATIC,110.0,,FALSE,normal,150.0,Yes,1.0,flat,0.0,normal,1
+63,58.0,Male, Cleveland ,asymptomatic,128.0,216.0,0,lv hypertrophy,131.0,Yes,2.2,Flat,3.0, reversable defect ,1
+762,40.0,Male,VA Long Beach,Asymptomatic,125.0,0.0,Yes,normal,165.0,N,0.0,upsloping,0.0,reversable defect,1
+493,33.0,Female,HUNGARY,Asymptomatic,100.0,246.0,no,normal,150.0,TRUE,1.0,flat,0.0,reversable defect,1
+741,58.0,1,VA LONG BEACH,asymptomatic,116.0,0.0,FALSE,Normal,124.0,N,1.0,upsloping,1.0,reversable defect,2
+751,54.0,1,VA LONG BEACH,Asymptomatic,145.0,0.0,No,ST-T ABNORMALITY,,,,UPSLOPING,1.0,normal,3
+742,64.0,Male,Va Long Beach,asymptomatic,120.0,0.0,yes,st-t abnormality,106.0,0,2.0,Flat,1.0,,1
+831,65.0,M,Va Long Beach,Asymptomatic,,312.0,no,Lv Hypertrophy,,FALSE,,flat,1.0,reversable defect,3
+796,75.0,Male,VA Long Beach, asymptomatic ,170.0,203.0,Yes,St-T Abnormality,108.0,N,0.0,Upsloping,0.0,reversable defect,1
+48,50.0,M,Cleveland,asymptomatic,150.0,243.0,No,lv hypertrophy,128.0,0,2.6,flat,0.0, reversable defect ,4
+763,61.0,Male,VA Long Beach,asymptomatic,,0.0,Yes,ST-T ABNORMALITY,86.0,N,1.5,flat,0.0,REVERSABLE DEFECT,3
+592,52.0,M,Hungary,ASYMPTOMATIC,140.0,266.0,No,normal,134.0,1,2.0,FLAT,,Normal,1
+808,51.0,1,VA Long Beach,asymptomatic,140.0,227.0,Yes,st-t abnormality,,No,,Downsloping,1.0,reversable defect,0
+909,74.0,M,VA Long Beach,asymptomatic,155.0,310.0,0,normal,112.0,1,1.5,downsloping,3.0,normal,2
+506,46.0,Male,Hungary,asymptomatic,118.0,186.0,False,normal,124.0,No,0.0,flat,0.0,REVERSABLE DEFECT,1
+21,64.0,1,Cleveland,TYPICAL ANGINA,110.0,211.0,no,lv hypertrophy,144.0,1,1.8, flat ,0.0,normal,0
+425,51.0,Male,Hungary,atypical angina,130.0,224.0,no,Normal,150.0,No,0.0,flat,0.0,Normal,0
+653,56.0,M,Switzerland,non-anginal,120.0,0.0,False,normal,97.0,0,0.0,flat,1.0,reversable defect,0
+193,43.0,1,Cleveland,asymptomatic,132.0,247.0,yes,lv hypertrophy,143.0,1,0.1,Flat,0.0,reversable defect,1
+643,53.0,Male,Switzerland, asymptomatic ,125.0,0.0,,normal,120.0,0,1.5,upsloping,2.0,reversable defect,4
+216,56.0,Male,CLEVELAND,typical angina,120.0,193.0,0,lv hypertrophy,162.0,False,1.9,flat,0.0,reversable defect,0
+245,60.0,F,Cleveland,non-anginal,120.0,178.0,1,NORMAL,96.0,No,0.0,upsloping,0.0,normal,0
+364,43.0,F,Hungary,atypical angina,120.0,201.0,No,normal,165.0,No,0.0,UPSLOPING,0.0,reversable defect,0
+60,51.0,1,Cleveland,typical angina,125.0,213.0,No,lv hypertrophy,125.0,1,1.4,upsloping,1.0,normal,0
+222,54.0,F,Cleveland,non-anginal,108.0,267.0,0,lv hypertrophy,167.0,N,0.0, upsloping ,0.0,normal,0
+177,52.0,M,Cleveland,asymptomatic,108.0,233.0,TRUE,normal,147.0,No,0.1,upsloping,3.0,Reversable Defect,0
+450,54.0,F,Hungary,atypical angina,160.0,312.0,no,normal,130.0,False,0.0,downsloping,0.0,reversable defect,0
+56,54.0,male,Cleveland,Asymptomatic,124.0,266.0,no,lv hypertrophy,109.0,TRUE,2.2,flat,1.0,reversable defect,1
+804,62.0,M,VA Long Beach,Asymptomatic,135.0,297.0,False, normal ,130.0,Yes,1.0,Flat,0.0, fixed defect ,2
+255,43.0,Male, Cleveland ,asymptomatic,115.0,303.0,FALSE,normal,181.0,No,1.2,flat,0.0,normal,0
+386,46.0,M,Hungary,ASYMPTOMATIC,110.0,238.0,0,st-t abnormality,140.0,True,1.0,flat,1.0,normal,0
+198,45.0,Female,Cleveland,asymptomatic,138.0,236.0,FALSE,Lv Hypertrophy,152.0,TRUE,0.2,flat,0.0,normal,0
+69,59.0,M,Cleveland,asymptomatic,170.0,326.0,FALSE,lv hypertrophy,140.0,True,3.4,Downsloping,0.0,REVERSABLE DEFECT,2
+723,60.0,Male,VA Long Beach,asymptomatic,132.0,218.0,No,st-t abnormality,140.0,Yes,1.5,downsloping,0.0,,2
+745,52.0,male,VA LONG BEACH,non-anginal,128.0,0.0,0,st-t abnormality,180.0,False,3.0,upsloping,1.0,reversable defect,2
+714,69.0,M,Switzerland,asymptomatic,135.0,0.0,FALSE,normal,130.0,0,0.0,flat,0.0,fixed defect,1
+169,35.0,Male,Cleveland,asymptomatic,126.0,282.0,No,lv hypertrophy,156.0,Yes,0.0,upsloping,0.0,REVERSABLE DEFECT,1
+186,63.0,Female,CLEVELAND,atypical angina,140.0,195.0,False,normal,179.0,FALSE,0.0,Upsloping,2.0,normal,0
+36,42.0,Male,Cleveland,Asymptomatic,140.0,226.0,no,NORMAL,178.0,N,0.0,upsloping,0.0,NORMAL,0
+642,53.0,M,SWITZERLAND,Asymptomatic,120.0,0.0,False,normal,120.0,N,0.0,flat,1.0,reversable defect,1
